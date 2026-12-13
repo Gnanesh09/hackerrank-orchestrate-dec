@@ -17,9 +17,9 @@ import urllib.request
 from pathlib import Path
 
 URL = os.environ.get('GROQ_BASE_URL', 'https://api.groq.com/openai/v1') + '/chat/completions'
-DEFAULTS = {'text': 'llama-3.3-70b-versatile',
-            'vision': 'meta-llama/llama-4-scout-17b-16e-instruct',
-            'eval': 'openai/gpt-oss-120b'}
+DEFAULTS = {'text': 'openai/gpt-oss-120b',
+            'vision': 'qwen/qwen3.8-27b',
+            'eval': 'qwen/qwen3.8-27b'}
 # USD per million tokens (input, output). Used only for the cost estimate;
 # override with GROQ_PRICES='{"model": [in, out]}' when prices change.
 PRICES = {'llama-3.3-70b-versatile': (0.59, 0.79), 'llama-3.1-8b-instant': (0.05, 0.08),
@@ -38,8 +38,14 @@ def load_dotenv(path):
             os.environ.setdefault(m.group(1), m.group(2).strip('"\''))
 
 
+def models_for(role):
+    """Each role takes one model or a comma-separated fallback list."""
+    raw = os.environ.get({'text': 'GROQ_TEXT_MODEL', 'vision': 'GROQ_VISION_MODEL', 'eval': 'GROQ_EVAL_MODEL'}[role]) or DEFAULTS[role]
+    return [m.strip() for m in raw.split(',') if m.strip()]
+
+
 def model_for(role):
-    return os.environ.get({'text': 'GROQ_TEXT_MODEL', 'vision': 'GROQ_VISION_MODEL', 'eval': 'GROQ_EVAL_MODEL'}[role]) or DEFAULTS[role]
+    return models_for(role)[0]
 
 
 def keys():
@@ -63,7 +69,7 @@ class Groq:
         self.lock = threading.Lock()
         self.key_index = 0
         self.last_call = 0.0
-        self.dead = None
+        self.dead_models = {}
         self.max_retries = int(os.environ.get('GROQ_MAX_RETRIES', '6'))
         self.max_wait = float(os.environ.get('GROQ_MAX_WAIT_S', '90'))
         self.min_interval = float(os.environ.get('GROQ_MIN_INTERVAL_S', '0'))
@@ -73,12 +79,26 @@ class Groq:
             f.write(json.dumps(entry) + '\n')
 
     def chat(self, role, messages, case_id, purpose, max_tokens=900, json_mode=True):
-        """Returns (text, usage dict). Raises BudgetExhausted when every key is
-        rate limited beyond GROQ_MAX_WAIT_S so the caller can fall back."""
-        model = model_for(role)
+        """Returns (text, usage dict). Tries each configured model for the role in
+        order; a model whose rate limit needs longer than GROQ_MAX_WAIT_S is
+        skipped for the rest of the run. Raises BudgetExhausted when none is left."""
+        last = None
+        for model in models_for(role):
+            if model in self.dead_models:
+                last = BudgetExhausted(self.dead_models[model])
+                continue
+            try:
+                return self._chat(model, role, messages, case_id, purpose, max_tokens, json_mode)
+            except BudgetExhausted as ex:
+                last = ex
+        raise last or BudgetExhausted('no model configured')
+
+    def _chat(self, model, role, messages, case_id, purpose, max_tokens, json_mode):
         body = {'model': model, 'messages': messages, 'temperature': 0, 'max_tokens': max_tokens}
         if json_mode:
             body['response_format'] = {'type': 'json_object'}
+        if 'gpt-oss' in model:
+            body['reasoning_effort'] = os.environ.get('GROQ_REASONING_EFFORT', 'low')
         digest = hashlib.sha256(json.dumps(body, sort_keys=True).encode()).hexdigest()
         cached = self.cache_dir / f'{digest}.json'
         if cached.exists():
@@ -86,8 +106,6 @@ class Groq:
             self.record({'case_id': case_id, 'purpose': purpose, 'role': role, 'model': model, 'cached': True,
                          'prompt_tokens': 0, 'completion_tokens': 0, 'saved_tokens': hit['usage'].get('total_tokens', 0)})
             return hit['text'], dict(hit['usage'], cached=True)
-        if self.dead:
-            raise BudgetExhausted(self.dead)
         ks = keys()
         if not ks:
             raise BudgetExhausted('no GROQ_API_KEY configured')
@@ -123,8 +141,10 @@ class Groq:
                         tried_keys += 1
                         continue
                     if retry_after > self.max_wait:
-                        self.dead = f'rate limit needs {retry_after:.0f}s wait ({detail[:120]})'
-                        raise BudgetExhausted(self.dead)
+                        self.dead_models[model] = f'{model}: rate limit needs {retry_after:.0f}s wait ({detail[:120]})'
+                        self.record({'case_id': case_id, 'purpose': purpose, 'role': role, 'model': model,
+                                     'error': 'rate limit exhausted for this run'})
+                        raise BudgetExhausted(self.dead_models[model])
                     tried_keys = 0
                     time.sleep(retry_after + 0.5)
                 elif ex.code == 400 and json_mode and 'json' in detail.lower():

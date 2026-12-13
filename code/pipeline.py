@@ -87,6 +87,8 @@ def compact_input(e, pol, result, media_notes):
     req = e['request']
     cands = []
     for c in result['candidates']:
+        if 'ineligible_scope' in c['why']:
+            continue  # can never be funded; not worth prompt tokens
         row = {'ad_id': c['ad_id'], 'scope_id': c['scope_id'], 'region': c['region'], 'deliveries': [f['delivery_id'] for f in c['facts']],
                'spend': float(c['spend']), 'outcomes': c['q'], 'outcome_status': c['q_status'],
                'secondary': f'{c["num"]}/{c["den"]}' if c['den'] else c['s_status'], 'meets_limit': c['meets'],
@@ -95,7 +97,7 @@ def compact_input(e, pol, result, media_notes):
             row['active_limit'] = {'id': c['active_limit']['limit_id'], 'max_spend': c['active_limit']['max_spend_usd'],
                                    'text': clip(c['active_limit']['reason'], 420)}
         cands.append(row)
-    used = {c['ad_id'] for c in result['candidates']}
+    used = {r['ad_id'] for r in cands}
     ads = []
     for a in e['catalog']:
         if a['ad_id'] in used:
@@ -243,7 +245,11 @@ def n_review(s):
             used = {c['ad_id'] for c in result['candidates'] if 'ineligible_scope' not in c['why']}
             for a in e['catalog']:
                 if a['ad_id'] in used and a['media_path']:
-                    d = media.describe(client, ctx['dataset'], a['media_path'], ctx['media_cache'], case_id)
+                    try:
+                        d = media.describe(client, ctx['dataset'], a['media_path'], ctx['media_cache'], case_id)
+                    except Exception as ex:  # review continues on text evidence alone
+                        d = None
+                        trace.append({'step': 'vision', 'ad_id': a['ad_id'], 'error': f'{type(ex).__name__}: {str(ex)[:160]}'})
                     if d:
                         notes[a['ad_id']] = d
         payload = compact_input(e, pol, result, notes)
@@ -252,6 +258,20 @@ def n_review(s):
                                   case_id, 'review', max_tokens=800)
         data = llm.parse_json(text)
         excl, dropped = validate_exclusions(data.get('exclusions'), e, result) if flags else ([], data.get('exclusions') or [])
+        # A placement stays open to at least one unit: if the model would rule out every
+        # fundable unit in a placement, its reading is not trusted there.
+        fundable = {}
+        for c in result['candidates']:
+            if not c['why']:
+                fundable.setdefault(c['scope_id'], set()).add(c['ad_id'])
+        hit = {}
+        for x in excl:
+            hit.setdefault(x['scope_id'], set()).add(x['ad_id'])
+        wiped = {sid for sid, ads in hit.items() if fundable.get(sid) and fundable[sid] <= ads}
+        if wiped:
+            dropped = list(dropped) + [dict(x, dropped_because='would rule out every fundable unit in the placement')
+                                       for x in excl if x['scope_id'] in wiped]
+            excl = [x for x in excl if x['scope_id'] not in wiped]
         trace.append({'step': 'review', 'flags': flags, 'usage': usage, 'accepted_exclusions': excl,
                       'dropped_exclusions': dropped, 'media_notes': bool(notes)})
         if excl:
@@ -260,13 +280,10 @@ def n_review(s):
             reasons.update({f'{x["scope_id"]}/{x["ad_id"]}': why.get(x['category'], 'request_specific_exclusion') for x in excl})
             pol2 = dict(pol, exclude_pairs=list(reasons), exclude_reasons=reasons, review_exclusions=excl)
             result2 = engine.decide(e, pol2)
-            payload2 = compact_input(e, pol2, result2, notes)
-            payload2['note'] = 'Exclusions are final. Return exclusions as [] and write the prose for this final allocation.'
-            text2, usage2 = client.chat('text', [{'role': 'system', 'content': SYSTEM},
-                                                 {'role': 'user', 'content': json.dumps(payload2, ensure_ascii=False, separators=(',', ':'))}],
-                                        case_id, 'review_final', max_tokens=700)
-            data = llm.parse_json(text2)
-            trace.append({'step': 'review_final', 'usage': usage2, 'allocations': engine.allocation_rows(result2)})
+            # No second model call: the allocation changed, so the rationale is rebuilt
+            # by code and only the model's creative advice and test idea are kept.
+            data = {k: v for k, v in data.items() if k != 'rationale'}
+            trace.append({'step': 'review_applied', 'allocations': engine.allocation_rows(result2)})
             pol, result = pol2, result2
         prose = validate_prose(data, e, result)
         return {'mode': 'model_reviewed', 'prose': prose, 'policy': pol, 'result': result, 'trace': trace}
