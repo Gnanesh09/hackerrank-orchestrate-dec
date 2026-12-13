@@ -1,0 +1,664 @@
+{
+  "request": {
+    "case_id": "case_46",
+    "campaign_id": "campaign_13",
+    "question": "A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for first verified two-channel cross-posts? Use delivery_1963 as the reference extract for this review. A workspace counts once its first announcement is confirmed live on both assigned channels.",
+    "as_of": "2026-04-11",
+    "decision_deadline": "2026-04-14",
+    "budget_usd": "135",
+    "objective": "cost_per_outcome",
+    "success_event": "first_confirmed_two_channel_cross_post",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "two_channel_publication_failure_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "12"
+  },
+  "brief": {
+    "source_id": "campaign_13",
+    "path": "campaign_briefs\\fanout.md",
+    "text": "# Fanout · Publish the first cross-post\n\n- **Campaign ID** `campaign_13`\n\n## What the campaign is about\n\nHelp small marketing teams in the US Eastern and Pacific time zones schedule and publish their first launch announcement on two test channels using Fanout.\n\n## Success criteria\n\n- **Primary metric** Cost per first confirmed cross-post.\n- **Qualifying outcome** One scheduled launch post reaches confirmed publication on both assigned test channels. Count each eligible workspace once.\n\n## Budget\n\n- **Total budget** USD 560.\n- **Testing allowance** Up to USD 280 of the total.\n- **Decision deadline** Within three days of the reporting cutoff and after the scheduled posts have had time to settle.\n"
+  },
+  "scopes": [
+    {
+      "scope_id": "scope_1081",
+      "case_id": "case_46",
+      "country": "US",
+      "region": "US Eastern",
+      "audience": "New workspaces preparing a first announcement for two channels",
+      "platform": "Fanout",
+      "channel": "workspace_prompt",
+      "device": "desktop",
+      "os": "web",
+      "language": "en-US",
+      "age_band": "18+",
+      "eligible": 0,
+      "max_spend_usd": null
+    },
+    {
+      "scope_id": "scope_1082",
+      "case_id": "case_46",
+      "country": "US",
+      "region": "US Eastern",
+      "audience": "New workspaces preparing a first announcement for two channels",
+      "platform": "Fanout",
+      "channel": "workspace_prompt",
+      "device": "desktop",
+      "os": "web",
+      "language": "en-US",
+      "age_band": "18+",
+      "eligible": 1,
+      "max_spend_usd": 135.0
+    },
+    {
+      "scope_id": "scope_1083",
+      "case_id": "case_46",
+      "country": "US",
+      "region": "US Pacific",
+      "audience": "New workspaces preparing a first announcement for two channels",
+      "platform": "Fanout",
+      "channel": "workspace_prompt",
+      "device": "desktop",
+      "os": "web",
+      "language": "en-US",
+      "age_band": "18+",
+      "eligible": 0,
+      "max_spend_usd": null
+    }
+  ],
+  "catalog": [
+    {
+      "ad_id": "ad_162",
+      "campaign_id": "campaign_13",
+      "ad_copy": "Open the preview and check both publishing destinations.\nSchedule a test post\nOpen on the calendar",
+      "cta": "Schedule a test post",
+      "media_path": "",
+      "ad_source": "campaign",
+      "brand": "Fanout"
+    },
+    {
+      "ad_id": "ad_163",
+      "campaign_id": "campaign_13",
+      "ad_copy": "Open the preview and check both publishing destinations.\nSchedule a test post\nOpen on the calendar",
+      "cta": "Learn More",
+      "media_path": "",
+      "ad_source": "campaign",
+      "brand": "Fanout"
+    },
+    {
+      "ad_id": "ad_58",
+      "campaign_id": "campaign_13",
+      "ad_copy": "Schedule a test post\nOpen on the calendar",
+      "cta": "Schedule a test post",
+      "media_path": "",
+      "ad_source": "campaign",
+      "brand": "Fanout"
+    },
+    {
+      "ad_id": "ad_59",
+      "campaign_id": "campaign_13",
+      "ad_copy": "Schedule a test post\nOpen on the calendar\nScheduling checklist",
+      "cta": "Schedule a test post",
+      "media_path": "",
+      "ad_source": "campaign",
+      "brand": "Fanout"
+    },
+    {
+      "ad_id": "ad_60",
+      "campaign_id": "campaign_13",
+      "ad_copy": "Schedule a test post\nOpen on the scheduled post preview",
+      "cta": "Schedule a test post",
+      "media_path": "",
+      "ad_source": "campaign",
+      "brand": "Fanout"
+    },
+    {
+      "ad_id": "ad_61",
+      "campaign_id": "campaign_13",
+      "ad_copy": "Schedule a test post\nOpen on the scheduled post preview\nScheduling checklist",
+      "cta": "Schedule a test post",
+      "media_path": "",
+      "ad_source": "campaign",
+      "brand": "Fanout"
+    },
+    {
+      "ad_id": "ad_62",
+      "campaign_id": "campaign_13",
+      "ad_copy": "Schedule your launch announcement once. Then check that it has gone live on both of your assigned channels.",
+      "cta": "Schedule a test post",
+      "media_path": "",
+      "ad_source": "campaign",
+      "brand": "Fanout"
+    }
+  ],
+  "deliveries": [
+    {
+      "delivery": {
+        "delivery_id": "delivery_1963",
+        "scope_id": "scope_1081",
+        "delivery_date": "2026-03-10",
+        "impressions": 28315,
+        "clicks": 1415,
+        "interactions": 1765,
+        "video_starts": null,
+        "spend_usd": 292.9,
+        "ad_id": "ad_58",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_13"
+      },
+      "outcomes": [
+        {
+          "report_id": "outcome-report_4126",
+          "delivery_id": "delivery_1963",
+          "event": "outbound_click",
+          "stage": "funnel",
+          "count": 1415,
+          "reported_on": "2026-03-11",
+          "settles_on": null,
+          "measurement_definition": "Paid outbound clicks. Reporting window 2026-03-04 through 2026-03-10."
+        }
+      ],
+      "secondary_reports": [],
+      "video_segments": [],
+      "metrics": {
+        "spend_usd": 292.9,
+        "qualifying_outcomes": null,
+        "cost_per_outcome_usd": null,
+        "outcomes_per_usd": null,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "unavailable",
+          "source_id": null
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "unavailable",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": null,
+          "numerator": null,
+          "denominator": null,
+          "window_days": null,
+          "settles_on": null,
+          "source_id": null
+        }
+      }
+    },
+    {
+      "delivery": {
+        "delivery_id": "delivery_1960",
+        "scope_id": "scope_1082",
+        "delivery_date": "2026-03-31",
+        "impressions": 27235,
+        "clicks": 835,
+        "interactions": 970,
+        "video_starts": null,
+        "spend_usd": 310.15,
+        "ad_id": "ad_58",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_13"
+      },
+      "outcomes": [
+        {
+          "report_id": "outcome-report_4125",
+          "delivery_id": "delivery_1960",
+          "event": "outbound_click",
+          "stage": "funnel",
+          "count": 835,
+          "reported_on": "2026-04-01",
+          "settles_on": null,
+          "measurement_definition": "Paid outbound clicks. Reporting window 2026-03-25 through 2026-03-31."
+        },
+        {
+          "report_id": "outcome-report_4119",
+          "delivery_id": "delivery_1960",
+          "event": "announcement_scheduled",
+          "stage": "funnel",
+          "count": 240,
+          "reported_on": "2026-04-03",
+          "settles_on": null,
+          "measurement_definition": null
+        },
+        {
+          "report_id": "outcome-report_4120",
+          "delivery_id": "delivery_1960",
+          "event": "first_confirmed_two_channel_cross_post",
+          "stage": "outcome",
+          "count": 75,
+          "reported_on": "2026-04-03",
+          "settles_on": null,
+          "measurement_definition": null
+        }
+      ],
+      "secondary_reports": [
+        {
+          "report_id": "secondary-report_2029",
+          "delivery_id": "delivery_1960",
+          "metric": "two_channel_publication_failure_rate",
+          "numerator": 25,
+          "denominator": 240,
+          "window_days": 3,
+          "reported_on": "2026-04-04",
+          "settles_on": null
+        }
+      ],
+      "video_segments": [],
+      "metrics": {
+        "spend_usd": 310.15,
+        "qualifying_outcomes": 75,
+        "cost_per_outcome_usd": 4.135333333333333,
+        "outcomes_per_usd": 0.24181847493148478,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.135333333333333,
+          "unit": "USD",
+          "status": "confirmed",
+          "source_id": "outcome-report_4120"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 10.416666666666666,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 25,
+          "denominator": 240,
+          "window_days": 3,
+          "settles_on": null,
+          "source_id": "secondary-report_2029"
+        }
+      }
+    },
+    {
+      "delivery": {
+        "delivery_id": "delivery_1961",
+        "scope_id": "scope_1082",
+        "delivery_date": "2026-03-31",
+        "impressions": 28098,
+        "clicks": 786,
+        "interactions": 979,
+        "video_starts": null,
+        "spend_usd": 310.15,
+        "ad_id": "ad_61",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_13"
+      },
+      "outcomes": [
+        {
+          "report_id": "outcome-report_4121",
+          "delivery_id": "delivery_1961",
+          "event": "announcement_scheduled",
+          "stage": "funnel",
+          "count": 255,
+          "reported_on": "2026-04-01",
+          "settles_on": null,
+          "measurement_definition": null
+        },
+        {
+          "report_id": "outcome-report_4122",
+          "delivery_id": "delivery_1961",
+          "event": "first_confirmed_two_channel_cross_post",
+          "stage": "outcome",
+          "count": 55,
+          "reported_on": "2026-04-03",
+          "settles_on": null,
+          "measurement_definition": null
+        }
+      ],
+      "secondary_reports": [
+        {
+          "report_id": "secondary-report_2030",
+          "delivery_id": "delivery_1961",
+          "metric": "two_channel_publication_failure_rate",
+          "numerator": 25,
+          "denominator": 255,
+          "window_days": 3,
+          "reported_on": "2026-04-05",
+          "settles_on": null
+        }
+      ],
+      "video_segments": [],
+      "metrics": {
+        "spend_usd": 310.15,
+        "qualifying_outcomes": 55,
+        "cost_per_outcome_usd": 5.639090909090909,
+        "outcomes_per_usd": 0.17733354828308884,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.639090909090909,
+          "unit": "USD",
+          "status": "confirmed",
+          "source_id": "outcome-report_4122"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 9.803921568627452,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 25,
+          "denominator": 255,
+          "window_days": 3,
+          "settles_on": null,
+          "source_id": "secondary-report_2030"
+        }
+      }
+    },
+    {
+      "delivery": {
+        "delivery_id": "delivery_1962",
+        "scope_id": "scope_1083",
+        "delivery_date": "2026-03-03",
+        "impressions": 30771,
+        "clicks": 646,
+        "interactions": 890,
+        "video_starts": null,
+        "spend_usd": 365.25,
+        "ad_id": "ad_61",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_13"
+      },
+      "outcomes": [
+        {
+          "report_id": "outcome-report_4123",
+          "delivery_id": "delivery_1962",
+          "event": "announcement_scheduled",
+          "stage": "funnel",
+          "count": 254,
+          "reported_on": "2026-03-04",
+          "settles_on": null,
+          "measurement_definition": null
+        },
+        {
+          "report_id": "outcome-report_4124",
+          "delivery_id": "delivery_1962",
+          "event": "first_confirmed_two_channel_cross_post",
+          "stage": "outcome",
+          "count": 125,
+          "reported_on": "2026-03-06",
+          "settles_on": null,
+          "measurement_definition": null
+        }
+      ],
+      "secondary_reports": [
+        {
+          "report_id": "secondary-report_2031",
+          "delivery_id": "delivery_1962",
+          "metric": "two_channel_publication_failure_rate",
+          "numerator": 24,
+          "denominator": 254,
+          "window_days": 3,
+          "reported_on": "2026-03-08",
+          "settles_on": null
+        }
+      ],
+      "video_segments": [],
+      "metrics": {
+        "spend_usd": 365.25,
+        "qualifying_outcomes": 125,
+        "cost_per_outcome_usd": 2.922,
+        "outcomes_per_usd": 0.34223134839151265,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.922,
+          "unit": "USD",
+          "status": "confirmed",
+          "source_id": "outcome-report_4124"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 9.448818897637794,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 254,
+          "window_days": 3,
+          "settles_on": null,
+          "source_id": "secondary-report_2031"
+        }
+      }
+    }
+  ],
+  "known_ad_limits": [],
+  "comparisons": [],
+  "comparison_extra_deliveries": [],
+  "retrieval_trace": [
+    {
+      "tool": "get_campaign_brief",
+      "case_id": "case_46",
+      "source_ids": [
+        "campaign_13"
+      ]
+    },
+    {
+      "tool": "get_case_scopes",
+      "query": "SELECT * FROM case_scopes.case_scopes WHERE case_id=? ORDER BY scope_id",
+      "params": [
+        "case_46"
+      ],
+      "row_count": 3,
+      "source_ids": [
+        "scope_1081",
+        "scope_1082",
+        "scope_1083"
+      ]
+    },
+    {
+      "tool": "get_ad_catalog",
+      "query": "SELECT * FROM ads.ads WHERE campaign_id=? ORDER BY ad_id",
+      "params": [
+        "campaign_13"
+      ],
+      "row_count": 7,
+      "source_ids": [
+        "ad_162",
+        "ad_163",
+        "ad_58",
+        "ad_59",
+        "ad_60",
+        "ad_61",
+        "ad_62"
+      ]
+    },
+    {
+      "tool": "query_performance",
+      "query": "SELECT d.*, a.ad_source, a.campaign_id\n            FROM delivery_report.delivery_report d JOIN case_scopes.case_scopes s USING(scope_id)\n            JOIN ads.ads a USING(ad_id)\n            WHERE s.case_id=? AND a.campaign_id=? AND d.delivery_date<=? ORDER BY d.scope_id,d.ad_id,d.delivery_id",
+      "params": [
+        "case_46",
+        "campaign_13",
+        "2026-04-11"
+      ],
+      "row_count": 4,
+      "source_ids": [
+        "ad_58",
+        "ad_61",
+        "delivery_1960",
+        "delivery_1961",
+        "delivery_1962",
+        "delivery_1963",
+        "scope_1081",
+        "scope_1082",
+        "scope_1083"
+      ]
+    },
+    {
+      "tool": "get_ad_limits",
+      "query": "SELECT l.* FROM ad_limits.ad_limits l\n            JOIN case_scopes.case_scopes s USING(scope_id) WHERE s.case_id=? AND l.reported_on<=?\n            ORDER BY l.scope_id,l.ad_id,l.effective_on,l.reported_on",
+      "params": [
+        "case_46",
+        "2026-04-11"
+      ],
+      "row_count": 0,
+      "source_ids": []
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "query": "SELECT t.* FROM ab_tests.ab_tests t\n            WHERE t.reported_on<=? AND t.comparison_id IN (\n                SELECT x.comparison_id FROM ab_tests.ab_tests x\n                JOIN delivery_report.delivery_report d USING(delivery_id)\n                JOIN case_scopes.case_scopes s USING(scope_id)\n                JOIN ads.ads a USING(ad_id)\n                WHERE s.case_id=? AND a.campaign_id=? AND x.reported_on<=? AND d.delivery_date<=?)\n            ORDER BY t.comparison_id,t.arm_id,t.delivery_id",
+      "params": [
+        "2026-04-11",
+        "case_46",
+        "campaign_13",
+        "2026-04-11",
+        "2026-04-11"
+      ],
+      "row_count": 0,
+      "source_ids": []
+    },
+    {
+      "tool": "get_outcome_reports",
+      "query": "SELECT * FROM outcome_reports.outcome_reports\n            WHERE delivery_id=? AND reported_on<=? ORDER BY reported_on, report_id",
+      "params": [
+        "delivery_1963",
+        "2026-04-11"
+      ],
+      "row_count": 1,
+      "source_ids": [
+        "delivery_1963",
+        "outcome-report_4126"
+      ]
+    },
+    {
+      "tool": "get_secondary_reports",
+      "query": "SELECT * FROM secondary_reports.secondary_reports\n            WHERE delivery_id=? AND reported_on<=? ORDER BY reported_on, report_id",
+      "params": [
+        "delivery_1963",
+        "2026-04-11"
+      ],
+      "row_count": 0,
+      "source_ids": []
+    },
+    {
+      "tool": "get_video_segments",
+      "query": "SELECT * FROM video_segment_metrics.video_segment_metrics\n            WHERE delivery_id=? AND reported_on<=? ORDER BY segment_start_ms, reported_on",
+      "params": [
+        "delivery_1963",
+        "2026-04-11"
+      ],
+      "row_count": 0,
+      "source_ids": []
+    },
+    {
+      "tool": "get_outcome_reports",
+      "query": "SELECT * FROM outcome_reports.outcome_reports\n            WHERE delivery_id=? AND reported_on<=? ORDER BY reported_on, report_id",
+      "params": [
+        "delivery_1960",
+        "2026-04-11"
+      ],
+      "row_count": 3,
+      "source_ids": [
+        "delivery_1960",
+        "outcome-report_4119",
+        "outcome-report_4120",
+        "outcome-report_4125"
+      ]
+    },
+    {
+      "tool": "get_secondary_reports",
+      "query": "SELECT * FROM secondary_reports.secondary_reports\n            WHERE delivery_id=? AND reported_on<=? ORDER BY reported_on, report_id",
+      "params": [
+        "delivery_1960",
+        "2026-04-11"
+      ],
+      "row_count": 1,
+      "source_ids": [
+        "delivery_1960",
+        "secondary-report_2029"
+      ]
+    },
+    {
+      "tool": "get_video_segments",
+      "query": "SELECT * FROM video_segment_metrics.video_segment_metrics\n            WHERE delivery_id=? AND reported_on<=? ORDER BY segment_start_ms, reported_on",
+      "params": [
+        "delivery_1960",
+        "2026-04-11"
+      ],
+      "row_count": 0,
+      "source_ids": []
+    },
+    {
+      "tool": "get_outcome_reports",
+      "query": "SELECT * FROM outcome_reports.outcome_reports\n            WHERE delivery_id=? AND reported_on<=? ORDER BY reported_on, report_id",
+      "params": [
+        "delivery_1961",
+        "2026-04-11"
+      ],
+      "row_count": 2,
+      "source_ids": [
+        "delivery_1961",
+        "outcome-report_4121",
+        "outcome-report_4122"
+      ]
+    },
+    {
+      "tool": "get_secondary_reports",
+      "query": "SELECT * FROM secondary_reports.secondary_reports\n            WHERE delivery_id=? AND reported_on<=? ORDER BY reported_on, report_id",
+      "params": [
+        "delivery_1961",
+        "2026-04-11"
+      ],
+      "row_count": 1,
+      "source_ids": [
+        "delivery_1961",
+        "secondary-report_2030"
+      ]
+    },
+    {
+      "tool": "get_video_segments",
+      "query": "SELECT * FROM video_segment_metrics.video_segment_metrics\n            WHERE delivery_id=? AND reported_on<=? ORDER BY segment_start_ms, reported_on",
+      "params": [
+        "delivery_1961",
+        "2026-04-11"
+      ],
+      "row_count": 0,
+      "source_ids": []
+    },
+    {
+      "tool": "get_outcome_reports",
+      "query": "SELECT * FROM outcome_reports.outcome_reports\n            WHERE delivery_id=? AND reported_on<=? ORDER BY reported_on, report_id",
+      "params": [
+        "delivery_1962",
+        "2026-04-11"
+      ],
+      "row_count": 2,
+      "source_ids": [
+        "delivery_1962",
+        "outcome-report_4123",
+        "outcome-report_4124"
+      ]
+    },
+    {
+      "tool": "get_secondary_reports",
+      "query": "SELECT * FROM secondary_reports.secondary_reports\n            WHERE delivery_id=? AND reported_on<=? ORDER BY reported_on, report_id",
+      "params": [
+        "delivery_1962",
+        "2026-04-11"
+      ],
+      "row_count": 1,
+      "source_ids": [
+        "delivery_1962",
+        "secondary-report_2031"
+      ]
+    },
+    {
+      "tool": "get_video_segments",
+      "query": "SELECT * FROM video_segment_metrics.video_segment_metrics\n            WHERE delivery_id=? AND reported_on<=? ORDER BY segment_start_ms, reported_on",
+      "params": [
+        "delivery_1962",
+        "2026-04-11"
+      ],
+      "row_count": 0,
+      "source_ids": []
+    }
+  ]
+}

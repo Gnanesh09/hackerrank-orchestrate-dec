@@ -1,0 +1,713 @@
+{
+  "request": {
+    "case_id": "case_58",
+    "campaign_id": "campaign_28",
+    "question": "Decide whether Texas should finance the newer LinkedIn sandbox ad for the next enrollment. Reconstruct the assigned-arm readout and verify what has actually passed the first-publication check. Say how to revise the comparison or what to wait for if the edit is not ready. Count one first sandbox campaign that passes publication verification per eligible marketer.",
+    "as_of": "2026-08-28",
+    "decision_deadline": "2026-08-31",
+    "budget_usd": "120",
+    "objective": "cost_per_outcome",
+    "success_event": "verified_first_sandbox_campaign_published",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "first_sandbox_publish_failure_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "10"
+  },
+  "brief": {
+    "source_id": "campaign_28",
+    "path": "campaign_briefs\\linkedin.md",
+    "text": "# LinkedIn · Get B2B marketers to launch their first LinkedIn ad\n\n- **Campaign ID** `campaign_28`\n\n## What the campaign is about\n\nGet B2B marketers at eligible organizations in Texas and New York to publish their first LinkedIn ad campaign in the exercise’s Campaign Manager sandbox.\n\n## Success criteria\n\n- **Primary metric** Cost per verified first campaign published.\n- **Qualifying outcome** One first campaign per eligible organization reaches published status in the sandbox.\n\n## Budget\n\n- **Total budget** USD 510.\n- **Testing allowance** Up to USD 250 of the total.\n- **Decision deadline** Within three days of the reporting cutoff and after publishing outcomes settle.\n"
+  },
+  "scopes": [
+    {
+      "scope_id": "scope_241",
+      "case_id": "case_58",
+      "country": "US",
+      "region": "Texas",
+      "audience": "B2B marketers building their first Campaign Manager draft",
+      "platform": "LinkedIn",
+      "channel": "linkedin_feed",
+      "device": "desktop",
+      "os": "web",
+      "language": "en-US",
+      "age_band": "35-44",
+      "eligible": 1,
+      "max_spend_usd": 120.0
+    },
+    {
+      "scope_id": "scope_242",
+      "case_id": "case_58",
+      "country": "US",
+      "region": "New York",
+      "audience": "B2B marketers building their first Campaign Manager draft",
+      "platform": "LinkedIn",
+      "channel": "linkedin_feed",
+      "device": "desktop",
+      "os": "web",
+      "language": "en-US",
+      "age_band": "35-44",
+      "eligible": 0,
+      "max_spend_usd": null
+    },
+    {
+      "scope_id": "scope_243",
+      "case_id": "case_58",
+      "country": "US",
+      "region": "Texas",
+      "audience": "Unbooked reserve audience, excluded from this placement",
+      "platform": "LinkedIn",
+      "channel": "linkedin_feed",
+      "device": "desktop",
+      "os": "web",
+      "language": "en-US",
+      "age_band": "35-44",
+      "eligible": 0,
+      "max_spend_usd": null
+    }
+  ],
+  "catalog": [
+    {
+      "ad_id": "ad_131",
+      "campaign_id": "campaign_28",
+      "ad_copy": "New to LinkedIn Campaign Manager? Use the sandbox exercise to take your first campaign from draft to published.",
+      "cta": "Learn More",
+      "media_path": "media/linkedin/designed-to-work-1117316390974202.jpg",
+      "ad_source": "campaign",
+      "brand": "LinkedIn"
+    },
+    {
+      "ad_id": "ad_132",
+      "campaign_id": "campaign_28",
+      "ad_copy": "3M+ views and no conversions? Smells a lot like bullspend. LinkedIn Ads",
+      "cta": "Try the campaign exercise",
+      "media_path": "media/linkedin/views-without-conversions-1132163459198338.jpg",
+      "ad_source": "campaign",
+      "brand": "LinkedIn"
+    },
+    {
+      "ad_id": "ad_133",
+      "campaign_id": "campaign_28",
+      "ad_copy": "Some things are designed to look good. Others are designed to work. Most marketing budgets confuse the two. Drive revenue with LinkedIn Ads.",
+      "cta": "Learn More",
+      "media_path": "media/linkedin/designed-to-work-1117316390974202.jpg",
+      "ad_source": "campaign",
+      "brand": "LinkedIn"
+    },
+    {
+      "ad_id": "ad_134",
+      "campaign_id": "campaign_28",
+      "ad_copy": "3M+ views and no conversions? Smells a lot like bullspend. LinkedIn Ads",
+      "cta": "Learn More",
+      "media_path": "media/linkedin/views-without-conversions-1132163459198338.jpg",
+      "ad_source": "campaign",
+      "brand": "LinkedIn"
+    },
+    {
+      "ad_id": "ad_184",
+      "campaign_id": "campaign_28",
+      "ad_copy": "Create a draft in the sandbox, then publish your first test campaign.\nNew to LinkedIn Campaign Manager? Use the sandbox exercise to take your first campaign from draft to published.",
+      "cta": "Learn More",
+      "media_path": "media/linkedin/designed-to-work-1117316390974202.jpg",
+      "ad_source": "campaign",
+      "brand": "LinkedIn"
+    }
+  ],
+  "deliveries": [
+    {
+      "delivery": {
+        "delivery_id": "delivery_697",
+        "scope_id": "scope_241",
+        "delivery_date": "2026-05-25",
+        "impressions": 35519,
+        "clicks": 1096,
+        "interactions": 1357,
+        "video_starts": null,
+        "spend_usd": 615.9,
+        "ad_id": "ad_131",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_28"
+      },
+      "outcomes": [
+        {
+          "report_id": "outcome-report_1449",
+          "delivery_id": "delivery_697",
+          "event": "sandbox_campaign_draft_created",
+          "stage": "funnel",
+          "count": 354,
+          "reported_on": "2026-05-26",
+          "settles_on": null,
+          "measurement_definition": null
+        },
+        {
+          "report_id": "outcome-report_1450",
+          "delivery_id": "delivery_697",
+          "event": "verified_first_sandbox_campaign_published",
+          "stage": "outcome",
+          "count": 55,
+          "reported_on": "2026-05-29",
+          "settles_on": null,
+          "measurement_definition": null
+        }
+      ],
+      "secondary_reports": [
+        {
+          "report_id": "secondary-report_795",
+          "delivery_id": "delivery_697",
+          "metric": "first_sandbox_publish_failure_rate",
+          "numerator": 28,
+          "denominator": 315,
+          "window_days": 3,
+          "reported_on": "2026-06-04",
+          "settles_on": null
+        }
+      ],
+      "video_segments": [],
+      "metrics": {
+        "spend_usd": 615.9,
+        "qualifying_outcomes": 55,
+        "cost_per_outcome_usd": 11.198181818181817,
+        "outcomes_per_usd": 0.08930021107322618,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 11.198181818181817,
+          "unit": "USD",
+          "status": "confirmed",
+          "source_id": "outcome-report_1450"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 8.88888888888889,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 28,
+          "denominator": 315,
+          "window_days": 3,
+          "settles_on": null,
+          "source_id": "secondary-report_795"
+        }
+      }
+    },
+    {
+      "delivery": {
+        "delivery_id": "delivery_698",
+        "scope_id": "scope_241",
+        "delivery_date": "2026-05-25",
+        "impressions": 21310,
+        "clicks": 890,
+        "interactions": 1088,
+        "video_starts": null,
+        "spend_usd": 369.55,
+        "ad_id": "ad_184",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_28"
+      },
+      "outcomes": [
+        {
+          "report_id": "outcome-report_1451",
+          "delivery_id": "delivery_698",
+          "event": "sandbox_campaign_draft_created",
+          "stage": "funnel",
+          "count": 355,
+          "reported_on": "2026-05-29",
+          "settles_on": null,
+          "measurement_definition": null
+        },
+        {
+          "report_id": "outcome-report_1452",
+          "delivery_id": "delivery_698",
+          "event": "sandbox_completion_dashboard_rows",
+          "stage": "funnel",
+          "count": 25,
+          "reported_on": "2026-05-29",
+          "settles_on": null,
+          "measurement_definition": "Provisional browser-session completions. Previews and migrated drafts may appear more than once."
+        },
+        {
+          "report_id": "outcome-report_5213",
+          "delivery_id": "delivery_698",
+          "event": "verified_first_sandbox_campaign_published",
+          "stage": "outcome",
+          "count": null,
+          "reported_on": "2026-08-28",
+          "settles_on": "2026-09-01",
+          "measurement_definition": "First verified campaign publication per eligible marketer. Migration reconciliation pending."
+        }
+      ],
+      "secondary_reports": [
+        {
+          "report_id": "secondary-report_796",
+          "delivery_id": "delivery_698",
+          "metric": "first_sandbox_publish_failure_rate",
+          "numerator": 30,
+          "denominator": 355,
+          "window_days": 3,
+          "reported_on": "2026-06-04",
+          "settles_on": null
+        }
+      ],
+      "video_segments": [],
+      "metrics": {
+        "spend_usd": 369.55,
+        "qualifying_outcomes": null,
+        "cost_per_outcome_usd": null,
+        "outcomes_per_usd": null,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "pending",
+          "source_id": "outcome-report_5213"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 8.450704225352112,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 30,
+          "denominator": 355,
+          "window_days": 3,
+          "settles_on": null,
+          "source_id": "secondary-report_796"
+        }
+      }
+    },
+    {
+      "delivery": {
+        "delivery_id": "delivery_699",
+        "scope_id": "scope_241",
+        "delivery_date": "2026-05-25",
+        "impressions": 14209,
+        "clicks": 563,
+        "interactions": 739,
+        "video_starts": null,
+        "spend_usd": 246.35,
+        "ad_id": "ad_184",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_28"
+      },
+      "outcomes": [
+        {
+          "report_id": "outcome-report_1453",
+          "delivery_id": "delivery_699",
+          "event": "sandbox_campaign_draft_created",
+          "stage": "funnel",
+          "count": 215,
+          "reported_on": "2026-05-26",
+          "settles_on": null,
+          "measurement_definition": null
+        },
+        {
+          "report_id": "outcome-report_1454",
+          "delivery_id": "delivery_699",
+          "event": "sandbox_completion_dashboard_rows",
+          "stage": "funnel",
+          "count": 85,
+          "reported_on": "2026-05-29",
+          "settles_on": null,
+          "measurement_definition": "Provisional browser-session completions. Previews and migrated drafts may appear more than once."
+        },
+        {
+          "report_id": "outcome-report_5215",
+          "delivery_id": "delivery_699",
+          "event": "verified_first_sandbox_campaign_published",
+          "stage": "outcome",
+          "count": null,
+          "reported_on": "2026-08-28",
+          "settles_on": "2026-09-01",
+          "measurement_definition": "First verified campaign publication per eligible marketer. Migration reconciliation pending."
+        }
+      ],
+      "secondary_reports": [
+        {
+          "report_id": "secondary-report_797",
+          "delivery_id": "delivery_699",
+          "metric": "first_sandbox_publish_failure_rate",
+          "numerator": 20,
+          "denominator": 215,
+          "window_days": 3,
+          "reported_on": "2026-06-04",
+          "settles_on": null
+        }
+      ],
+      "video_segments": [],
+      "metrics": {
+        "spend_usd": 246.35,
+        "qualifying_outcomes": null,
+        "cost_per_outcome_usd": null,
+        "outcomes_per_usd": null,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "pending",
+          "source_id": "outcome-report_5215"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 9.30232558139535,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 20,
+          "denominator": 215,
+          "window_days": 3,
+          "settles_on": null,
+          "source_id": "secondary-report_797"
+        }
+      }
+    },
+    {
+      "delivery": {
+        "delivery_id": "delivery_700",
+        "scope_id": "scope_242",
+        "delivery_date": "2026-05-25",
+        "impressions": 24426,
+        "clicks": 1395,
+        "interactions": 1607,
+        "video_starts": null,
+        "spend_usd": 523.5,
+        "ad_id": "ad_132",
+        "ad_source": "campaign",
+        "campaign_id": "campaign_28"
+      },
+      "outcomes": [
+        {
+          "report_id": "outcome-report_1455",
+          "delivery_id": "delivery_700",
+          "event": "sandbox_campaign_draft_created",
+          "stage": "funnel",
+          "count": 603,
+          "reported_on": "2026-05-26",
+          "settles_on": null,
+          "measurement_definition": null
+        },
+        {
+          "report_id": "outcome-report_1456",
+          "delivery_id": "delivery_700",
+          "event": "verified_first_sandbox_campaign_published",
+          "stage": "outcome",
+          "count": 135,
+          "reported_on": "2026-05-29",
+          "settles_on": null,
+          "measurement_definition": null
+        }
+      ],
+      "secondary_reports": [
+        {
+          "report_id": "secondary-report_798",
+          "delivery_id": "delivery_700",
+          "metric": "first_sandbox_publish_failure_rate",
+          "numerator": 35,
+          "denominator": 410,
+          "window_days": 3,
+          "reported_on": "2026-06-04",
+          "settles_on": null
+        }
+      ],
+      "video_segments": [],
+      "metrics": {
+        "spend_usd": 523.5,
+        "qualifying_outcomes": 135,
+        "cost_per_outcome_usd": 3.8777777777777778,
+        "outcomes_per_usd": 0.25787965616045844,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.8777777777777778,
+          "unit": "USD",
+          "status": "confirmed",
+          "source_id": "outcome-report_1456"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 8.536585365853659,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 35,
+          "denominator": 410,
+          "window_days": 3,
+          "settles_on": null,
+          "source_id": "secondary-report_798"
+        }
+      }
+    }
+  ],
+  "known_ad_limits": [],
+  "comparisons": [
+    {
+      "comparison_id": "ab-test_58",
+      "arm_id": "arm_01",
+      "delivery_id": "delivery_697",
+      "assignment_method": "Main control delivery. The draft-to-publish dashboard keys completion rows to browser sessions. Primary outcome review uses the verified sandbox campaign ID. The publisher check for both treatment batches is still open at the booking cutoff, including migrated draft IDs.",
+      "changed_element": "The incumbent retains the original first sentence.",
+      "held_fixed": "Design controls and observed settings: offer and CTA, same media and original body copy, same market, channel and delivery dates, mutually exclusive assignment roster and matched audit window.",
+      "reported_on": "2026-08-28"
+    },
+    {
+      "comparison_id": "ab-test_58",
+      "arm_id": "arm_02",
+      "delivery_id": "delivery_698",
+      "assignment_method": "First treatment delivery. The draft-to-publish dashboard keys completion rows to browser sessions. Primary outcome review uses the verified sandbox campaign ID. The publisher check for both treatment batches is still open at the booking cutoff, including migrated draft IDs.",
+      "changed_element": "The caption adds “Create a draft in the sandbox, then publish your first test campaign.” before the original first sentence.",
+      "held_fixed": "Design controls and observed settings: offer and CTA, same media and original body copy, same market, channel and delivery dates, mutually exclusive assignment roster and matched audit window.",
+      "reported_on": "2026-08-28"
+    },
+    {
+      "comparison_id": "ab-test_58",
+      "arm_id": "arm_02",
+      "delivery_id": "delivery_699",
+      "assignment_method": "Second treatment delivery. The draft-to-publish dashboard keys completion rows to browser sessions. Primary outcome review uses the verified sandbox campaign ID. The publisher check for both treatment batches is still open at the booking cutoff, including migrated draft IDs.",
+      "changed_element": "The caption adds “Create a draft in the sandbox, then publish your first test campaign.” before the original first sentence.",
+      "held_fixed": "Design controls and observed settings: offer and CTA, same media and original body copy, same market, channel and delivery dates, mutually exclusive assignment roster and matched audit window.",
+      "reported_on": "2026-08-28"
+    }
+  ],
+  "comparison_extra_deliveries": [],
+  "retrieval_trace": [
+    {
+      "tool": "get_campaign_brief",
+      "case_id": "case_58",
+      "source_ids": [
+        "campaign_28"
+      ]
+    },
+    {
+      "tool": "get_case_scopes",
+      "query": "SELECT * FROM case_scopes.case_scopes WHERE case_id=? ORDER BY scope_id",
+      "params": [
+        "case_58"
+      ],
+      "row_count": 3,
+      "source_ids": [
+        "scope_241",
+        "scope_242",
+        "scope_243"
+      ]
+    },
+    {
+      "tool": "get_ad_catalog",
+      "query": "SELECT * FROM ads.ads WHERE campaign_id=? ORDER BY ad_id",
+      "params": [
+        "campaign_28"
+      ],
+      "row_count": 5,
+      "source_ids": [
+        "ad_131",
+        "ad_132",
+        "ad_133",
+        "ad_134",
+        "ad_184"
+      ]
+    },
+    {
+      "tool": "query_performance",
+      "query": "SELECT d.*, a.ad_source, a.campaign_id\n            FROM delivery_report.delivery_report d JOIN case_scopes.case_scopes s USING(scope_id)\n            JOIN ads.ads a USING(ad_id)\n            WHERE s.case_id=? AND a.campaign_id=? AND d.delivery_date<=? ORDER BY d.scope_id,d.ad_id,d.delivery_id",
+      "params": [
+        "case_58",
+        "campaign_28",
+        "2026-08-28"
+      ],
+      "row_count": 4,
+      "source_ids": [
+        "ad_131",
+        "ad_132",
+        "ad_184",
+        "delivery_697",
+        "delivery_698",
+        "delivery_699",
+        "delivery_700",
+        "scope_241",
+        "scope_242"
+      ]
+    },
+    {
+      "tool": "get_ad_limits",
+      "query": "SELECT l.* FROM ad_limits.ad_limits l\n            JOIN case_scopes.case_scopes s USING(scope_id) WHERE s.case_id=? AND l.reported_on<=?\n            ORDER BY l.scope_id,l.ad_id,l.effective_on,l.reported_on",
+      "params": [
+        "case_58",
+        "2026-08-28"
+      ],
+      "row_count": 0,
+      "source_ids": []
+    },
+    {
+      "tool": "get_ab_comparisons",
+      "query": "SELECT t.* FROM ab_tests.ab_tests t\n            WHERE t.reported_on<=? AND t.comparison_id IN (\n                SELECT x.comparison_id FROM ab_tests.ab_tests x\n                JOIN delivery_report.delivery_report d USING(delivery_id)\n                JOIN case_scopes.case_scopes s USING(scope_id)\n                JOIN ads.ads a USING(ad_id)\n                WHERE s.case_id=? AND a.campaign_id=? AND x.reported_on<=? AND d.delivery_date<=?)\n            ORDER BY t.comparison_id,t.arm_id,t.delivery_id",
+      "params": [
+        "2026-08-28",
+        "case_58",
+        "campaign_28",
+        "2026-08-28",
+        "2026-08-28"
+      ],
+      "row_count": 3,
+      "source_ids": [
+        "ab-test_58",
+        "delivery_697",
+        "delivery_698",
+        "delivery_699"
+      ]
+    },
+    {
+      "tool": "get_outcome_reports",
+      "query": "SELECT * FROM outcome_reports.outcome_reports\n            WHERE delivery_id=? AND reported_on<=? ORDER BY reported_on, report_id",
+      "params": [
+        "delivery_697",
+        "2026-08-28"
+      ],
+      "row_count": 2,
+      "source_ids": [
+        "delivery_697",
+        "outcome-report_1449",
+        "outcome-report_1450"
+      ]
+    },
+    {
+      "tool": "get_secondary_reports",
+      "query": "SELECT * FROM secondary_reports.secondary_reports\n            WHERE delivery_id=? AND reported_on<=? ORDER BY reported_on, report_id",
+      "params": [
+        "delivery_697",
+        "2026-08-28"
+      ],
+      "row_count": 1,
+      "source_ids": [
+        "delivery_697",
+        "secondary-report_795"
+      ]
+    },
+    {
+      "tool": "get_video_segments",
+      "query": "SELECT * FROM video_segment_metrics.video_segment_metrics\n            WHERE delivery_id=? AND reported_on<=? ORDER BY segment_start_ms, reported_on",
+      "params": [
+        "delivery_697",
+        "2026-08-28"
+      ],
+      "row_count": 0,
+      "source_ids": []
+    },
+    {
+      "tool": "get_outcome_reports",
+      "query": "SELECT * FROM outcome_reports.outcome_reports\n            WHERE delivery_id=? AND reported_on<=? ORDER BY reported_on, report_id",
+      "params": [
+        "delivery_698",
+        "2026-08-28"
+      ],
+      "row_count": 3,
+      "source_ids": [
+        "delivery_698",
+        "outcome-report_1451",
+        "outcome-report_1452",
+        "outcome-report_5213"
+      ]
+    },
+    {
+      "tool": "get_secondary_reports",
+      "query": "SELECT * FROM secondary_reports.secondary_reports\n            WHERE delivery_id=? AND reported_on<=? ORDER BY reported_on, report_id",
+      "params": [
+        "delivery_698",
+        "2026-08-28"
+      ],
+      "row_count": 1,
+      "source_ids": [
+        "delivery_698",
+        "secondary-report_796"
+      ]
+    },
+    {
+      "tool": "get_video_segments",
+      "query": "SELECT * FROM video_segment_metrics.video_segment_metrics\n            WHERE delivery_id=? AND reported_on<=? ORDER BY segment_start_ms, reported_on",
+      "params": [
+        "delivery_698",
+        "2026-08-28"
+      ],
+      "row_count": 0,
+      "source_ids": []
+    },
+    {
+      "tool": "get_outcome_reports",
+      "query": "SELECT * FROM outcome_reports.outcome_reports\n            WHERE delivery_id=? AND reported_on<=? ORDER BY reported_on, report_id",
+      "params": [
+        "delivery_699",
+        "2026-08-28"
+      ],
+      "row_count": 3,
+      "source_ids": [
+        "delivery_699",
+        "outcome-report_1453",
+        "outcome-report_1454",
+        "outcome-report_5215"
+      ]
+    },
+    {
+      "tool": "get_secondary_reports",
+      "query": "SELECT * FROM secondary_reports.secondary_reports\n            WHERE delivery_id=? AND reported_on<=? ORDER BY reported_on, report_id",
+      "params": [
+        "delivery_699",
+        "2026-08-28"
+      ],
+      "row_count": 1,
+      "source_ids": [
+        "delivery_699",
+        "secondary-report_797"
+      ]
+    },
+    {
+      "tool": "get_video_segments",
+      "query": "SELECT * FROM video_segment_metrics.video_segment_metrics\n            WHERE delivery_id=? AND reported_on<=? ORDER BY segment_start_ms, reported_on",
+      "params": [
+        "delivery_699",
+        "2026-08-28"
+      ],
+      "row_count": 0,
+      "source_ids": []
+    },
+    {
+      "tool": "get_outcome_reports",
+      "query": "SELECT * FROM outcome_reports.outcome_reports\n            WHERE delivery_id=? AND reported_on<=? ORDER BY reported_on, report_id",
+      "params": [
+        "delivery_700",
+        "2026-08-28"
+      ],
+      "row_count": 2,
+      "source_ids": [
+        "delivery_700",
+        "outcome-report_1455",
+        "outcome-report_1456"
+      ]
+    },
+    {
+      "tool": "get_secondary_reports",
+      "query": "SELECT * FROM secondary_reports.secondary_reports\n            WHERE delivery_id=? AND reported_on<=? ORDER BY reported_on, report_id",
+      "params": [
+        "delivery_700",
+        "2026-08-28"
+      ],
+      "row_count": 1,
+      "source_ids": [
+        "delivery_700",
+        "secondary-report_798"
+      ]
+    },
+    {
+      "tool": "get_video_segments",
+      "query": "SELECT * FROM video_segment_metrics.video_segment_metrics\n            WHERE delivery_id=? AND reported_on<=? ORDER BY segment_start_ms, reported_on",
+      "params": [
+        "delivery_700",
+        "2026-08-28"
+      ],
+      "row_count": 0,
+      "source_ids": []
+    }
+  ]
+}

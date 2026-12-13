@@ -1,0 +1,9 @@
+{
+  "case_ids": [
+    "case_58"
+  ],
+  "text_model": "openai/gpt-oss-20b",
+  "vision_model": "qwen/qwen3.8-27b",
+  "vision_enabled": true,
+  "dataset": "D:\\GNANESH_PROJECTS\\hackerrank-orchestrate-december\\hackerrank-orchestrate-december26\\dataset"
+}

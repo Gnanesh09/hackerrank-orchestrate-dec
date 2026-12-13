@@ -1,0 +1,1236 @@
+{
+  "metric": "exact allocation and unallocated budget match only; not full agent evaluation",
+  "total": 37,
+  "matches": 37,
+  "cases": [
+    {
+      "case_id": "case_01",
+      "allocation_exact_match": true,
+      "expected": [
+        {
+          "ad_variant_id": "ad_12",
+          "scope": {
+            "scope_id": "scope_110"
+          },
+          "allocation_usd": 55
+        },
+        {
+          "ad_variant_id": "ad_13",
+          "scope": {
+            "scope_id": "scope_29"
+          },
+          "allocation_usd": 110
+        }
+      ],
+      "actual": [
+        {
+          "ad_variant_id": "ad_13",
+          "scope": {
+            "scope_id": "scope_29"
+          },
+          "allocation_usd": 110.0
+        },
+        {
+          "ad_variant_id": "ad_12",
+          "scope": {
+            "scope_id": "scope_110"
+          },
+          "allocation_usd": 55.0
+        }
+      ],
+      "expected_unallocated": 15.0,
+      "actual_unallocated": 15.0,
+      "candidate_diagnostics": []
+    },
+    {
+      "case_id": "case_02",
+      "allocation_exact_match": true,
+      "expected": [
+        {
+          "ad_variant_id": "ad_05",
+          "scope": {
+            "scope_id": "scope_54"
+          },
+          "allocation_usd": 77
+        },
+        {
+          "ad_variant_id": "ad_04",
+          "scope": {
+            "scope_id": "scope_40"
+          },
+          "allocation_usd": 77
+        }
+      ],
+      "actual": [
+        {
+          "ad_variant_id": "ad_05",
+          "scope": {
+            "scope_id": "scope_54"
+          },
+          "allocation_usd": 77.0
+        },
+        {
+          "ad_variant_id": "ad_04",
+          "scope": {
+            "scope_id": "scope_40"
+          },
+          "allocation_usd": 77.0
+        }
+      ],
+      "expected_unallocated": 17.0,
+      "actual_unallocated": 17.0,
+      "candidate_diagnostics": []
+    },
+    {
+      "case_id": "case_03",
+      "allocation_exact_match": true,
+      "expected": [
+        {
+          "ad_variant_id": "ad_06",
+          "scope": {
+            "scope_id": "scope_76"
+          },
+          "allocation_usd": 73
+        }
+      ],
+      "actual": [
+        {
+          "ad_variant_id": "ad_06",
+          "scope": {
+            "scope_id": "scope_76"
+          },
+          "allocation_usd": 73.0
+        }
+      ],
+      "expected_unallocated": 112.0,
+      "actual_unallocated": 112.0,
+      "candidate_diagnostics": []
+    },
+    {
+      "case_id": "case_04",
+      "allocation_exact_match": true,
+      "expected": [
+        {
+          "ad_variant_id": "ad_16",
+          "scope": {
+            "scope_id": "scope_69"
+          },
+          "allocation_usd": 81
+        }
+      ],
+      "actual": [
+        {
+          "ad_variant_id": "ad_16",
+          "scope": {
+            "scope_id": "scope_69"
+          },
+          "allocation_usd": 81.0
+        }
+      ],
+      "expected_unallocated": 84.0,
+      "actual_unallocated": 84.0,
+      "candidate_diagnostics": []
+    },
+    {
+      "case_id": "case_05",
+      "allocation_exact_match": true,
+      "expected": [
+        {
+          "ad_variant_id": "ad_21",
+          "scope": {
+            "scope_id": "scope_117"
+          },
+          "allocation_usd": 87
+        },
+        {
+          "ad_variant_id": "ad_23",
+          "scope": {
+            "scope_id": "scope_88"
+          },
+          "allocation_usd": 74
+        }
+      ],
+      "actual": [
+        {
+          "ad_variant_id": "ad_21",
+          "scope": {
+            "scope_id": "scope_117"
+          },
+          "allocation_usd": 87.0
+        },
+        {
+          "ad_variant_id": "ad_23",
+          "scope": {
+            "scope_id": "scope_88"
+          },
+          "allocation_usd": 74.0
+        }
+      ],
+      "expected_unallocated": 21.0,
+      "actual_unallocated": 21.0,
+      "candidate_diagnostics": []
+    },
+    {
+      "case_id": "case_06",
+      "allocation_exact_match": true,
+      "expected": [
+        {
+          "ad_variant_id": "ad_27",
+          "scope": {
+            "scope_id": "scope_02"
+          },
+          "allocation_usd": 74
+        },
+        {
+          "ad_variant_id": "ad_27",
+          "scope": {
+            "scope_id": "scope_104"
+          },
+          "allocation_usd": 86
+        }
+      ],
+      "actual": [
+        {
+          "ad_variant_id": "ad_27",
+          "scope": {
+            "scope_id": "scope_02"
+          },
+          "allocation_usd": 74.0
+        },
+        {
+          "ad_variant_id": "ad_27",
+          "scope": {
+            "scope_id": "scope_104"
+          },
+          "allocation_usd": 86.0
+        }
+      ],
+      "expected_unallocated": 0.0,
+      "actual_unallocated": 0.0,
+      "candidate_diagnostics": []
+    },
+    {
+      "case_id": "case_07",
+      "allocation_exact_match": true,
+      "expected": [
+        {
+          "ad_variant_id": "ad_31",
+          "scope": {
+            "scope_id": "scope_92"
+          },
+          "allocation_usd": 65
+        },
+        {
+          "ad_variant_id": "ad_28",
+          "scope": {
+            "scope_id": "scope_48"
+          },
+          "allocation_usd": 78
+        }
+      ],
+      "actual": [
+        {
+          "ad_variant_id": "ad_31",
+          "scope": {
+            "scope_id": "scope_92"
+          },
+          "allocation_usd": 65.0
+        },
+        {
+          "ad_variant_id": "ad_28",
+          "scope": {
+            "scope_id": "scope_48"
+          },
+          "allocation_usd": 78.0
+        }
+      ],
+      "expected_unallocated": 57.0,
+      "actual_unallocated": 57.0,
+      "candidate_diagnostics": []
+    },
+    {
+      "case_id": "case_08",
+      "allocation_exact_match": true,
+      "expected": [
+        {
+          "ad_variant_id": "ad_36",
+          "scope": {
+            "scope_id": "scope_119"
+          },
+          "allocation_usd": 82
+        }
+      ],
+      "actual": [
+        {
+          "ad_variant_id": "ad_36",
+          "scope": {
+            "scope_id": "scope_119"
+          },
+          "allocation_usd": 82.0
+        }
+      ],
+      "expected_unallocated": 49.0,
+      "actual_unallocated": 49.0,
+      "candidate_diagnostics": []
+    },
+    {
+      "case_id": "case_09",
+      "allocation_exact_match": true,
+      "expected": [
+        {
+          "ad_variant_id": "ad_38",
+          "scope": {
+            "scope_id": "scope_118"
+          },
+          "allocation_usd": 98
+        },
+        {
+          "ad_variant_id": "ad_40",
+          "scope": {
+            "scope_id": "scope_90"
+          },
+          "allocation_usd": 66
+        }
+      ],
+      "actual": [
+        {
+          "ad_variant_id": "ad_38",
+          "scope": {
+            "scope_id": "scope_118"
+          },
+          "allocation_usd": 98.0
+        },
+        {
+          "ad_variant_id": "ad_40",
+          "scope": {
+            "scope_id": "scope_90"
+          },
+          "allocation_usd": 66.0
+        }
+      ],
+      "expected_unallocated": 36.0,
+      "actual_unallocated": 36.0,
+      "candidate_diagnostics": []
+    },
+    {
+      "case_id": "case_10",
+      "allocation_exact_match": true,
+      "expected": [
+        {
+          "ad_variant_id": "ad_41",
+          "scope": {
+            "scope_id": "scope_42"
+          },
+          "allocation_usd": 103
+        },
+        {
+          "ad_variant_id": "ad_41",
+          "scope": {
+            "scope_id": "scope_36"
+          },
+          "allocation_usd": 74
+        }
+      ],
+      "actual": [
+        {
+          "ad_variant_id": "ad_41",
+          "scope": {
+            "scope_id": "scope_42"
+          },
+          "allocation_usd": 103.0
+        },
+        {
+          "ad_variant_id": "ad_41",
+          "scope": {
+            "scope_id": "scope_36"
+          },
+          "allocation_usd": 74.0
+        }
+      ],
+      "expected_unallocated": 0.0,
+      "actual_unallocated": 0.0,
+      "candidate_diagnostics": []
+    },
+    {
+      "case_id": "case_11",
+      "allocation_exact_match": true,
+      "expected": [
+        {
+          "ad_variant_id": "ad_47",
+          "scope": {
+            "scope_id": "scope_17"
+          },
+          "allocation_usd": 78
+        },
+        {
+          "ad_variant_id": "ad_48",
+          "scope": {
+            "scope_id": "scope_96"
+          },
+          "allocation_usd": 66
+        }
+      ],
+      "actual": [
+        {
+          "ad_variant_id": "ad_47",
+          "scope": {
+            "scope_id": "scope_17"
+          },
+          "allocation_usd": 78.0
+        },
+        {
+          "ad_variant_id": "ad_48",
+          "scope": {
+            "scope_id": "scope_96"
+          },
+          "allocation_usd": 66.0
+        }
+      ],
+      "expected_unallocated": 56.0,
+      "actual_unallocated": 56.0,
+      "candidate_diagnostics": []
+    },
+    {
+      "case_id": "case_12",
+      "allocation_exact_match": true,
+      "expected": [
+        {
+          "ad_variant_id": "ad_53",
+          "scope": {
+            "scope_id": "scope_101"
+          },
+          "allocation_usd": 75
+        },
+        {
+          "ad_variant_id": "ad_53",
+          "scope": {
+            "scope_id": "scope_46"
+          },
+          "allocation_usd": 50
+        }
+      ],
+      "actual": [
+        {
+          "ad_variant_id": "ad_53",
+          "scope": {
+            "scope_id": "scope_101"
+          },
+          "allocation_usd": 75.0
+        },
+        {
+          "ad_variant_id": "ad_53",
+          "scope": {
+            "scope_id": "scope_46"
+          },
+          "allocation_usd": 50.0
+        }
+      ],
+      "expected_unallocated": 0.0,
+      "actual_unallocated": 0.0,
+      "candidate_diagnostics": []
+    },
+    {
+      "case_id": "case_13",
+      "allocation_exact_match": true,
+      "expected": [],
+      "actual": [],
+      "expected_unallocated": 200.0,
+      "actual_unallocated": 200.0,
+      "candidate_diagnostics": []
+    },
+    {
+      "case_id": "case_14",
+      "allocation_exact_match": true,
+      "expected": [
+        {
+          "ad_variant_id": "ad_59",
+          "scope": {
+            "scope_id": "scope_57"
+          },
+          "allocation_usd": 69
+        },
+        {
+          "ad_variant_id": "ad_60",
+          "scope": {
+            "scope_id": "scope_14"
+          },
+          "allocation_usd": 88
+        }
+      ],
+      "actual": [
+        {
+          "ad_variant_id": "ad_59",
+          "scope": {
+            "scope_id": "scope_57"
+          },
+          "allocation_usd": 69.0
+        },
+        {
+          "ad_variant_id": "ad_60",
+          "scope": {
+            "scope_id": "scope_14"
+          },
+          "allocation_usd": 88.0
+        }
+      ],
+      "expected_unallocated": 3.0,
+      "actual_unallocated": 3.0,
+      "candidate_diagnostics": []
+    },
+    {
+      "case_id": "case_15",
+      "allocation_exact_match": true,
+      "expected": [
+        {
+          "ad_variant_id": "ad_63",
+          "scope": {
+            "scope_id": "scope_99"
+          },
+          "allocation_usd": 70
+        }
+      ],
+      "actual": [
+        {
+          "ad_variant_id": "ad_63",
+          "scope": {
+            "scope_id": "scope_99"
+          },
+          "allocation_usd": 70.0
+        }
+      ],
+      "expected_unallocated": 101.0,
+      "actual_unallocated": 101.0,
+      "candidate_diagnostics": []
+    },
+    {
+      "case_id": "case_16",
+      "allocation_exact_match": true,
+      "expected": [
+        {
+          "ad_variant_id": "ad_69",
+          "scope": {
+            "scope_id": "scope_93"
+          },
+          "allocation_usd": 30
+        },
+        {
+          "ad_variant_id": "ad_70",
+          "scope": {
+            "scope_id": "scope_121"
+          },
+          "allocation_usd": 89
+        },
+        {
+          "ad_variant_id": "ad_70",
+          "scope": {
+            "scope_id": "scope_93"
+          },
+          "allocation_usd": 45
+        }
+      ],
+      "actual": [
+        {
+          "ad_variant_id": "ad_69",
+          "scope": {
+            "scope_id": "scope_93"
+          },
+          "allocation_usd": 30.0
+        },
+        {
+          "ad_variant_id": "ad_70",
+          "scope": {
+            "scope_id": "scope_121"
+          },
+          "allocation_usd": 89.0
+        },
+        {
+          "ad_variant_id": "ad_70",
+          "scope": {
+            "scope_id": "scope_93"
+          },
+          "allocation_usd": 45.0
+        }
+      ],
+      "expected_unallocated": 36.0,
+      "actual_unallocated": 36.0,
+      "candidate_diagnostics": []
+    },
+    {
+      "case_id": "case_17",
+      "allocation_exact_match": true,
+      "expected": [
+        {
+          "ad_variant_id": "ad_73",
+          "scope": {
+            "scope_id": "scope_114"
+          },
+          "allocation_usd": 69
+        },
+        {
+          "ad_variant_id": "ad_71",
+          "scope": {
+            "scope_id": "scope_63"
+          },
+          "allocation_usd": 59
+        }
+      ],
+      "actual": [
+        {
+          "ad_variant_id": "ad_73",
+          "scope": {
+            "scope_id": "scope_114"
+          },
+          "allocation_usd": 69.0
+        },
+        {
+          "ad_variant_id": "ad_71",
+          "scope": {
+            "scope_id": "scope_63"
+          },
+          "allocation_usd": 59.0
+        }
+      ],
+      "expected_unallocated": 0.0,
+      "actual_unallocated": 0.0,
+      "candidate_diagnostics": []
+    },
+    {
+      "case_id": "case_18",
+      "allocation_exact_match": true,
+      "expected": [
+        {
+          "ad_variant_id": "ad_76",
+          "scope": {
+            "scope_id": "scope_12"
+          },
+          "allocation_usd": 78
+        },
+        {
+          "ad_variant_id": "ad_75",
+          "scope": {
+            "scope_id": "scope_122"
+          },
+          "allocation_usd": 68
+        }
+      ],
+      "actual": [
+        {
+          "ad_variant_id": "ad_76",
+          "scope": {
+            "scope_id": "scope_12"
+          },
+          "allocation_usd": 78.0
+        },
+        {
+          "ad_variant_id": "ad_75",
+          "scope": {
+            "scope_id": "scope_122"
+          },
+          "allocation_usd": 68.0
+        }
+      ],
+      "expected_unallocated": 54.0,
+      "actual_unallocated": 54.0,
+      "candidate_diagnostics": []
+    },
+    {
+      "case_id": "case_19",
+      "allocation_exact_match": true,
+      "expected": [
+        {
+          "ad_variant_id": "ad_82",
+          "scope": {
+            "scope_id": "scope_74"
+          },
+          "allocation_usd": 81
+        }
+      ],
+      "actual": [
+        {
+          "ad_variant_id": "ad_82",
+          "scope": {
+            "scope_id": "scope_74"
+          },
+          "allocation_usd": 81.0
+        }
+      ],
+      "expected_unallocated": 101.0,
+      "actual_unallocated": 101.0,
+      "candidate_diagnostics": []
+    },
+    {
+      "case_id": "case_20",
+      "allocation_exact_match": true,
+      "expected": [
+        {
+          "ad_variant_id": "ad_87",
+          "scope": {
+            "scope_id": "scope_34"
+          },
+          "allocation_usd": 94
+        },
+        {
+          "ad_variant_id": "ad_87",
+          "scope": {
+            "scope_id": "scope_09"
+          },
+          "allocation_usd": 74
+        }
+      ],
+      "actual": [
+        {
+          "ad_variant_id": "ad_87",
+          "scope": {
+            "scope_id": "scope_34"
+          },
+          "allocation_usd": 94.0
+        },
+        {
+          "ad_variant_id": "ad_87",
+          "scope": {
+            "scope_id": "scope_09"
+          },
+          "allocation_usd": 74.0
+        }
+      ],
+      "expected_unallocated": 23.0,
+      "actual_unallocated": 23.0,
+      "candidate_diagnostics": []
+    },
+    {
+      "case_id": "case_21",
+      "allocation_exact_match": true,
+      "expected": [
+        {
+          "ad_variant_id": "ad_92",
+          "scope": {
+            "scope_id": "scope_68"
+          },
+          "allocation_usd": 99
+        },
+        {
+          "ad_variant_id": "ad_94",
+          "scope": {
+            "scope_id": "scope_08"
+          },
+          "allocation_usd": 55
+        }
+      ],
+      "actual": [
+        {
+          "ad_variant_id": "ad_92",
+          "scope": {
+            "scope_id": "scope_68"
+          },
+          "allocation_usd": 99.0
+        },
+        {
+          "ad_variant_id": "ad_94",
+          "scope": {
+            "scope_id": "scope_08"
+          },
+          "allocation_usd": 55.0
+        }
+      ],
+      "expected_unallocated": 0.0,
+      "actual_unallocated": 0.0,
+      "candidate_diagnostics": []
+    },
+    {
+      "case_id": "case_22",
+      "allocation_exact_match": true,
+      "expected": [
+        {
+          "ad_variant_id": "ad_99",
+          "scope": {
+            "scope_id": "scope_23"
+          },
+          "allocation_usd": 78
+        },
+        {
+          "ad_variant_id": "ad_100",
+          "scope": {
+            "scope_id": "scope_109"
+          },
+          "allocation_usd": 78
+        }
+      ],
+      "actual": [
+        {
+          "ad_variant_id": "ad_99",
+          "scope": {
+            "scope_id": "scope_23"
+          },
+          "allocation_usd": 78.0
+        },
+        {
+          "ad_variant_id": "ad_100",
+          "scope": {
+            "scope_id": "scope_109"
+          },
+          "allocation_usd": 78.0
+        }
+      ],
+      "expected_unallocated": 44.0,
+      "actual_unallocated": 44.0,
+      "candidate_diagnostics": []
+    },
+    {
+      "case_id": "case_23",
+      "allocation_exact_match": true,
+      "expected": [
+        {
+          "ad_variant_id": "ad_103",
+          "scope": {
+            "scope_id": "scope_59"
+          },
+          "allocation_usd": 77
+        }
+      ],
+      "actual": [
+        {
+          "ad_variant_id": "ad_103",
+          "scope": {
+            "scope_id": "scope_59"
+          },
+          "allocation_usd": 77.0
+        }
+      ],
+      "expected_unallocated": 60.0,
+      "actual_unallocated": 60.0,
+      "candidate_diagnostics": []
+    },
+    {
+      "case_id": "case_24",
+      "allocation_exact_match": true,
+      "expected": [
+        {
+          "ad_variant_id": "ad_107",
+          "scope": {
+            "scope_id": "scope_38"
+          },
+          "allocation_usd": 84
+        },
+        {
+          "ad_variant_id": "ad_108",
+          "scope": {
+            "scope_id": "scope_66"
+          },
+          "allocation_usd": 93
+        }
+      ],
+      "actual": [
+        {
+          "ad_variant_id": "ad_107",
+          "scope": {
+            "scope_id": "scope_38"
+          },
+          "allocation_usd": 84.0
+        },
+        {
+          "ad_variant_id": "ad_108",
+          "scope": {
+            "scope_id": "scope_66"
+          },
+          "allocation_usd": 93.0
+        }
+      ],
+      "expected_unallocated": 0.0,
+      "actual_unallocated": 0.0,
+      "candidate_diagnostics": []
+    },
+    {
+      "case_id": "case_25",
+      "allocation_exact_match": true,
+      "expected": [
+        {
+          "ad_variant_id": "ad_113",
+          "scope": {
+            "scope_id": "scope_94"
+          },
+          "allocation_usd": 65
+        }
+      ],
+      "actual": [
+        {
+          "ad_variant_id": "ad_113",
+          "scope": {
+            "scope_id": "scope_94"
+          },
+          "allocation_usd": 65.0
+        }
+      ],
+      "expected_unallocated": 106.0,
+      "actual_unallocated": 106.0,
+      "candidate_diagnostics": []
+    },
+    {
+      "case_id": "case_26",
+      "allocation_exact_match": true,
+      "expected": [
+        {
+          "ad_variant_id": "ad_120",
+          "scope": {
+            "scope_id": "scope_70"
+          },
+          "allocation_usd": 25
+        },
+        {
+          "ad_variant_id": "ad_120",
+          "scope": {
+            "scope_id": "scope_113"
+          },
+          "allocation_usd": 87
+        },
+        {
+          "ad_variant_id": "ad_117",
+          "scope": {
+            "scope_id": "scope_70"
+          },
+          "allocation_usd": 50
+        }
+      ],
+      "actual": [
+        {
+          "ad_variant_id": "ad_120",
+          "scope": {
+            "scope_id": "scope_70"
+          },
+          "allocation_usd": 25.0
+        },
+        {
+          "ad_variant_id": "ad_120",
+          "scope": {
+            "scope_id": "scope_113"
+          },
+          "allocation_usd": 87.0
+        },
+        {
+          "ad_variant_id": "ad_117",
+          "scope": {
+            "scope_id": "scope_70"
+          },
+          "allocation_usd": 50.0
+        }
+      ],
+      "expected_unallocated": 0.0,
+      "actual_unallocated": 0.0,
+      "candidate_diagnostics": []
+    },
+    {
+      "case_id": "case_27",
+      "allocation_exact_match": true,
+      "expected": [
+        {
+          "ad_variant_id": "ad_124",
+          "scope": {
+            "scope_id": "scope_26"
+          },
+          "allocation_usd": 84
+        },
+        {
+          "ad_variant_id": "ad_123",
+          "scope": {
+            "scope_id": "scope_07"
+          },
+          "allocation_usd": 86
+        }
+      ],
+      "actual": [
+        {
+          "ad_variant_id": "ad_124",
+          "scope": {
+            "scope_id": "scope_26"
+          },
+          "allocation_usd": 84.0
+        },
+        {
+          "ad_variant_id": "ad_123",
+          "scope": {
+            "scope_id": "scope_07"
+          },
+          "allocation_usd": 86.0
+        }
+      ],
+      "expected_unallocated": 27.0,
+      "actual_unallocated": 27.0,
+      "candidate_diagnostics": []
+    },
+    {
+      "case_id": "case_28",
+      "allocation_exact_match": true,
+      "expected": [
+        {
+          "ad_variant_id": "ad_127",
+          "scope": {
+            "scope_id": "scope_81"
+          },
+          "allocation_usd": 76
+        },
+        {
+          "ad_variant_id": "ad_128",
+          "scope": {
+            "scope_id": "scope_22"
+          },
+          "allocation_usd": 78
+        }
+      ],
+      "actual": [
+        {
+          "ad_variant_id": "ad_127",
+          "scope": {
+            "scope_id": "scope_81"
+          },
+          "allocation_usd": 76.0
+        },
+        {
+          "ad_variant_id": "ad_128",
+          "scope": {
+            "scope_id": "scope_22"
+          },
+          "allocation_usd": 78.0
+        }
+      ],
+      "expected_unallocated": 23.0,
+      "actual_unallocated": 23.0,
+      "candidate_diagnostics": []
+    },
+    {
+      "case_id": "case_29",
+      "allocation_exact_match": true,
+      "expected": [
+        {
+          "ad_variant_id": "ad_132",
+          "scope": {
+            "scope_id": "scope_55"
+          },
+          "allocation_usd": 96
+        }
+      ],
+      "actual": [
+        {
+          "ad_variant_id": "ad_132",
+          "scope": {
+            "scope_id": "scope_55"
+          },
+          "allocation_usd": 96.0
+        }
+      ],
+      "expected_unallocated": 49.0,
+      "actual_unallocated": 49.0,
+      "candidate_diagnostics": []
+    },
+    {
+      "case_id": "case_30",
+      "allocation_exact_match": true,
+      "expected": [
+        {
+          "ad_variant_id": "ad_135",
+          "scope": {
+            "scope_id": "scope_71"
+          },
+          "allocation_usd": 71
+        },
+        {
+          "ad_variant_id": "ad_137",
+          "scope": {
+            "scope_id": "scope_27"
+          },
+          "allocation_usd": 81
+        }
+      ],
+      "actual": [
+        {
+          "ad_variant_id": "ad_135",
+          "scope": {
+            "scope_id": "scope_71"
+          },
+          "allocation_usd": 71.0
+        },
+        {
+          "ad_variant_id": "ad_137",
+          "scope": {
+            "scope_id": "scope_27"
+          },
+          "allocation_usd": 81.0
+        }
+      ],
+      "expected_unallocated": 36.0,
+      "actual_unallocated": 36.0,
+      "candidate_diagnostics": []
+    },
+    {
+      "case_id": "case_31",
+      "allocation_exact_match": true,
+      "expected": [
+        {
+          "ad_variant_id": "ad_139",
+          "scope": {
+            "scope_id": "scope_82"
+          },
+          "allocation_usd": 79
+        },
+        {
+          "ad_variant_id": "ad_139",
+          "scope": {
+            "scope_id": "scope_61"
+          },
+          "allocation_usd": 72
+        }
+      ],
+      "actual": [
+        {
+          "ad_variant_id": "ad_139",
+          "scope": {
+            "scope_id": "scope_82"
+          },
+          "allocation_usd": 79.0
+        },
+        {
+          "ad_variant_id": "ad_139",
+          "scope": {
+            "scope_id": "scope_61"
+          },
+          "allocation_usd": 72.0
+        }
+      ],
+      "expected_unallocated": 0.0,
+      "actual_unallocated": 0.0,
+      "candidate_diagnostics": []
+    },
+    {
+      "case_id": "case_32",
+      "allocation_exact_match": true,
+      "expected": [
+        {
+          "ad_variant_id": "ad_102",
+          "scope": {
+            "scope_id": "scope_123"
+          },
+          "allocation_usd": 40
+        }
+      ],
+      "actual": [
+        {
+          "ad_variant_id": "ad_102",
+          "scope": {
+            "scope_id": "scope_123"
+          },
+          "allocation_usd": 40.0
+        }
+      ],
+      "expected_unallocated": 0.0,
+      "actual_unallocated": 0.0,
+      "candidate_diagnostics": []
+    },
+    {
+      "case_id": "case_33",
+      "allocation_exact_match": true,
+      "expected": [
+        {
+          "ad_variant_id": "ad_85",
+          "scope": {
+            "scope_id": "scope_124"
+          },
+          "allocation_usd": 50
+        }
+      ],
+      "actual": [
+        {
+          "ad_variant_id": "ad_85",
+          "scope": {
+            "scope_id": "scope_124"
+          },
+          "allocation_usd": 50.0
+        }
+      ],
+      "expected_unallocated": 0.0,
+      "actual_unallocated": 0.0,
+      "candidate_diagnostics": []
+    },
+    {
+      "case_id": "case_34",
+      "allocation_exact_match": true,
+      "expected": [],
+      "actual": [],
+      "expected_unallocated": 0.0,
+      "actual_unallocated": 0.0,
+      "candidate_diagnostics": []
+    },
+    {
+      "case_id": "case_35",
+      "allocation_exact_match": true,
+      "expected": [
+        {
+          "ad_variant_id": "ad_76",
+          "scope": {
+            "scope_id": "scope_126"
+          },
+          "allocation_usd": 50
+        }
+      ],
+      "actual": [
+        {
+          "ad_variant_id": "ad_76",
+          "scope": {
+            "scope_id": "scope_126"
+          },
+          "allocation_usd": 50.0
+        }
+      ],
+      "expected_unallocated": 20.0,
+      "actual_unallocated": 20.0,
+      "candidate_diagnostics": []
+    },
+    {
+      "case_id": "case_636",
+      "allocation_exact_match": true,
+      "expected": [
+        {
+          "ad_variant_id": "ad_139",
+          "scope": {
+            "scope_id": "scope_327"
+          },
+          "allocation_usd": 90
+        }
+      ],
+      "actual": [
+        {
+          "ad_variant_id": "ad_139",
+          "scope": {
+            "scope_id": "scope_327"
+          },
+          "allocation_usd": 90.0
+        }
+      ],
+      "expected_unallocated": 60.0,
+      "actual_unallocated": 60.0,
+      "candidate_diagnostics": []
+    },
+    {
+      "case_id": "case_637",
+      "allocation_exact_match": true,
+      "expected": [
+        {
+          "ad_variant_id": "ad_139",
+          "scope": {
+            "scope_id": "scope_328"
+          },
+          "allocation_usd": 120
+        }
+      ],
+      "actual": [
+        {
+          "ad_variant_id": "ad_139",
+          "scope": {
+            "scope_id": "scope_328"
+          },
+          "allocation_usd": 120.0
+        }
+      ],
+      "expected_unallocated": 30.0,
+      "actual_unallocated": 30.0,
+      "candidate_diagnostics": []
+    }
+  ]
+}

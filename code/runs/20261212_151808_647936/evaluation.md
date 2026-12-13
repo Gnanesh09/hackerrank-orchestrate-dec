@@ -1,0 +1,7 @@
+# Agent evaluation
+
+Hybrid structural checks and model-based review; not official scoring.
+
+| Case | Verdict | Issues |
+|---|---|---|
+| case_58 | fail | The plan allocates the full $120 budget to ad_131 (the control arm) despite the request asking to decide whether to finance the newer ad (ad_184). The plan's own recommendation is to 'Hold financing decision' for ad_184, but the allocation structure commits funds to the incumbent, which contradicts the 'hold' recommendation and fails to address the specific decision requested for the new ad.; The plan's rationale suggests 'use a different metric that is already available' as a revision option. This is unsupported and potentially misleading because the secondary metric (failure rate) is a guardrail, not a substitute for the primary objective (cost per outcome). The only valid revision is to wait for the settlement date or extend the deadline, not to switch the decision basis to a non-primary metric.; Unsupported policy: {'requirement': 'Make a definitive financing decision for ad_184 based on the comparison result by the decision deadline of 2026-08-31.', 'evidence_ids': ['case_58', 'ab-test_58'], 'explanation': 'The comparison outcomes for arm_02 are pending and settle on 2026-09-01, which is after the decision deadline. The optimizer cannot implement a decision based on future data that is not yet available at the decision deadline.'} |
