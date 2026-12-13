@@ -26,7 +26,19 @@ The steps are nodes of a LangGraph `StateGraph`. No sample answer is read at inf
 
 Completed A/B tests are reported per arm from the same confirmed counts the allocation uses (spend, outcomes, cost, secondary rate). An arm that spans several deliveries is pooled only when the assignment audit supports it; otherwise it is not funded. When more than one element changed, the finding says the difference cannot be credited to a single change. A proposed test changes one element, and its cost, available budget and `fits_budget` are computed by code.
 
+## Layout
+
+```text
+README.md, .env.example
+code/main.py            run the agent
+code/evaluation/        evaluator, evaluation.md, usage_report.md
+code/runs/current/      cases/<case_id>.json agent traces, usage.jsonl, run manifests
+dataset/                NOT included: copy the supplied dataset folder here
+```
+
 ## Setup
+
+Run everything from the folder that contains `code/` and `dataset/`. Python 3.10 or newer.
 
 ```bash
 python3 -m venv .venv && .venv/bin/pip install -r code/requirements.txt
@@ -37,12 +49,16 @@ Text, vision and evaluator models are set independently with `GROQ_TEXT_MODEL`, 
 
 ## Run
 
+One command reproduces `output.csv`:
+
 ```bash
-.venv/bin/python code/main.py              # all 500 requests -> output.csv
+.venv/bin/python code/main.py --fresh      # all 500 requests -> output.csv
 .venv/bin/python code/main.py --samples    # 37 worked samples
 .venv/bin/python code/evaluation/main.py   # evaluation.md + usage_report.md
 .venv/bin/python code/package.py           # code.zip
 ```
+
+Without `--fresh` the run resumes from the saved cases. Without a key, add `--llm none` for the fully deterministic answer.
 
 `--llm residual` is the default: the model is called only for requests where a signed note, a creative requirement or a multi-delivery test arm could change the answer (77 of 500). All other requests cost zero tokens.
 
