@@ -60,7 +60,7 @@ def main():
     p.add_argument('--dataset', type=Path, default=ROOT / 'dataset')
     p.add_argument('--run-dir', type=Path, default=HERE / 'runs' / 'current')
     p.add_argument('--output', type=Path)
-    p.add_argument('--llm', choices=['all', 'residual', 'none'], default=os.environ.get('ADORACLE_LLM', 'all'),
+    p.add_argument('--llm', choices=['all', 'residual', 'none'], default=os.environ.get('ADORACLE_LLM', 'residual'),
                    help='all: model review + prose for every case; residual: only cases whose signed text can change '
                         'eligibility; none: deterministic only')
     p.add_argument('--no-vision', action='store_true')

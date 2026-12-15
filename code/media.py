@@ -5,6 +5,7 @@ cases where a signed placement note makes eligibility depend on what the
 creative actually shows.
 """
 import base64
+import os
 import hashlib
 import json
 import shutil
@@ -33,8 +34,10 @@ def duration(path):
         return None
 
 
-def frames(path, tmp, max_frames=5):
+def frames(path, tmp, max_frames=None):
     """Returns [(label, jpeg_path)] scaled to 512px wide."""
+    # The vision model accepts a limited number of images per request.
+    max_frames = max_frames or int(os.environ.get('GROQ_VISION_MAX_IMAGES', '3'))
     path = Path(path)
     out = []
     if path.suffix.lower() in ('.mp4', '.mov', '.webm', '.m4v'):

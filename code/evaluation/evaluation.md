@@ -62,7 +62,7 @@ Prose fields are compared structurally (which ads, which comparison IDs, budget 
 
 ## 2. Full run: one verdict per scored case
 
-`output.csv`: 500 rows. pass 423, warn 77, fail 0. Judge model verdicts: 0 (not run, no key).
+`output.csv`: 500 rows. pass 500, warn 0, fail 0. Judge model verdicts: 0 (not run, no key).
 
 - **pass**: budget identity, caps, eligibility, evidence IDs and JSON shape hold, and the allocation equals an independent recomputation.
 - **warn**: invariants hold, but a signed note or multi-delivery arm could change eligibility and was not model-reviewed, or the judge flagged prose.
@@ -81,49 +81,49 @@ Prose fields are compared structurally (which ads, which comparison IDs, budget 
 | case_48 | pass | deterministic |  |
 | case_49 | pass | deterministic |  |
 | case_50 | pass | deterministic |  |
-| case_52 | warn | deterministic | signed text may affect eligibility and no model review ran: limit_text_has_creative_requirement, multi_delivery_arm |
+| case_52 | pass | model_reviewed |  |
 | case_54 | pass | deterministic |  |
 | case_55 | pass | deterministic |  |
 | case_57 | pass | deterministic |  |
-| case_58 | warn | deterministic | signed text may affect eligibility and no model review ran: multi_delivery_arm |
+| case_58 | pass | model_reviewed |  |
 | case_59 | pass | deterministic |  |
 | case_60 | pass | deterministic |  |
-| case_61 | warn | deterministic | signed text may affect eligibility and no model review ran: request_has_creative_requirement |
+| case_61 | pass | model_reviewed |  |
 | case_62 | pass | deterministic |  |
 | case_63 | pass | deterministic |  |
-| case_64 | warn | deterministic | signed text may affect eligibility and no model review ran: request_has_creative_requirement |
+| case_64 | pass | model_reviewed |  |
 | case_65 | pass | deterministic |  |
 | case_67 | pass | deterministic |  |
 | case_68 | pass | deterministic |  |
 | case_70 | pass | deterministic |  |
-| case_71 | warn | deterministic | signed text may affect eligibility and no model review ran: limit_text_has_creative_requirement |
+| case_71 | pass | model_reviewed |  |
 | case_72 | pass | deterministic |  |
 | case_73 | pass | deterministic |  |
 | case_74 | pass | deterministic |  |
-| case_75 | warn | deterministic | signed text may affect eligibility and no model review ran: limit_text_has_creative_requirement |
+| case_75 | pass | model_reviewed | model exclusion accepted: ad_55 (creative_clearance, quoted ad-limit_641) |
 | case_76 | pass | deterministic |  |
 | case_77 | pass | deterministic |  |
-| case_78 | warn | deterministic | signed text may affect eligibility and no model review ran: limit_text_has_creative_requirement |
+| case_78 | pass | model_reviewed | model exclusion accepted: ad_218 (request_rule, quoted ad-limit_928) |
 | case_80 | pass | deterministic |  |
 | case_81 | pass | deterministic |  |
 | case_82 | pass | deterministic |  |
 | case_83 | pass | deterministic |  |
 | case_85 | pass | deterministic |  |
-| case_86 | warn | deterministic | signed text may affect eligibility and no model review ran: limit_text_has_creative_requirement |
+| case_86 | pass | model_reviewed |  |
 | case_87 | pass | deterministic |  |
 | case_88 | pass | deterministic |  |
 | case_89 | pass | deterministic |  |
 | case_90 | pass | deterministic |  |
 | case_91 | pass | deterministic |  |
-| case_93 | warn | deterministic | signed text may affect eligibility and no model review ran: limit_text_has_creative_requirement |
+| case_93 | pass | model_reviewed | model exclusion accepted: ad_215 (request_rule, quoted ad-limit_904) |
 | case_94 | pass | deterministic |  |
 | case_99 | pass | deterministic |  |
 | case_100 | pass | deterministic |  |
 | case_101 | pass | deterministic |  |
 | case_102 | pass | deterministic |  |
-| case_103 | warn | deterministic | signed text may affect eligibility and no model review ran: limit_text_has_creative_requirement |
+| case_103 | pass | model_reviewed |  |
 | case_106 | pass | deterministic |  |
-| case_107 | warn | deterministic | signed text may affect eligibility and no model review ran: multi_delivery_arm |
+| case_107 | pass | model_reviewed |  |
 | case_109 | pass | deterministic |  |
 | case_111 | pass | deterministic |  |
 | case_112 | pass | deterministic |  |
@@ -138,12 +138,12 @@ Prose fields are compared structurally (which ads, which comparison IDs, budget 
 | case_122 | pass | deterministic |  |
 | case_123 | pass | deterministic |  |
 | case_124 | pass | deterministic |  |
-| case_126 | warn | deterministic | signed text may affect eligibility and no model review ran: limit_text_has_creative_requirement |
-| case_127 | warn | deterministic | signed text may affect eligibility and no model review ran: limit_text_has_creative_requirement |
+| case_126 | pass | model_reviewed |  |
+| case_127 | pass | model_reviewed |  |
 | case_128 | pass | deterministic |  |
 | case_129 | pass | deterministic |  |
 | case_131 | pass | deterministic |  |
-| case_132 | warn | deterministic | signed text may affect eligibility and no model review ran: request_has_creative_requirement |
+| case_132 | pass | model_reviewed |  |
 | case_133 | pass | deterministic |  |
 | case_134 | pass | deterministic |  |
 | case_135 | pass | deterministic |  |
@@ -163,18 +163,18 @@ Prose fields are compared structurally (which ads, which comparison IDs, budget 
 | case_153 | pass | deterministic |  |
 | case_155 | pass | deterministic |  |
 | case_156 | pass | deterministic |  |
-| case_157 | warn | deterministic | signed text may affect eligibility and no model review ran: request_has_creative_requirement |
+| case_157 | pass | model_reviewed |  |
 | case_158 | pass | deterministic |  |
 | case_160 | pass | deterministic |  |
-| case_161 | warn | deterministic | signed text may affect eligibility and no model review ran: multi_delivery_arm |
-| case_162 | warn | deterministic | signed text may affect eligibility and no model review ran: limit_text_has_creative_requirement |
+| case_161 | pass | model_reviewed |  |
+| case_162 | pass | model_reviewed | model exclusion accepted: ad_76 (request_rule, quoted ad-limit_689) |
 | case_164 | pass | deterministic |  |
 | case_165 | pass | deterministic |  |
 | case_166 | pass | deterministic |  |
 | case_168 | pass | deterministic |  |
 | case_169 | pass | deterministic |  |
 | case_170 | pass | deterministic |  |
-| case_171 | warn | deterministic | signed text may affect eligibility and no model review ran: request_has_creative_requirement |
+| case_171 | pass | model_reviewed |  |
 | case_172 | pass | deterministic |  |
 | case_173 | pass | deterministic |  |
 | case_175 | pass | deterministic |  |
@@ -186,11 +186,11 @@ Prose fields are compared structurally (which ads, which comparison IDs, budget 
 | case_182 | pass | deterministic |  |
 | case_183 | pass | deterministic |  |
 | case_184 | pass | deterministic |  |
-| case_188 | warn | deterministic | signed text may affect eligibility and no model review ran: limit_text_has_creative_requirement |
+| case_188 | pass | model_reviewed | model exclusion accepted: ad_33 (request_rule, quoted ad-limit_665) |
 | case_189 | pass | deterministic |  |
 | case_190 | pass | deterministic |  |
 | case_191 | pass | deterministic |  |
-| case_192 | warn | deterministic | signed text may affect eligibility and no model review ran: limit_text_has_creative_requirement |
+| case_192 | pass | model_reviewed |  |
 | case_193 | pass | deterministic |  |
 | case_195 | pass | deterministic |  |
 | case_196 | pass | deterministic |  |
@@ -210,42 +210,42 @@ Prose fields are compared structurally (which ads, which comparison IDs, budget 
 | case_213 | pass | deterministic |  |
 | case_214 | pass | deterministic |  |
 | case_215 | pass | deterministic |  |
-| case_216 | warn | deterministic | signed text may affect eligibility and no model review ran: limit_text_has_creative_requirement |
+| case_216 | pass | model_reviewed |  |
 | case_217 | pass | deterministic |  |
 | case_218 | pass | deterministic |  |
-| case_219 | warn | deterministic | signed text may affect eligibility and no model review ran: multi_delivery_arm |
+| case_219 | pass | model_reviewed |  |
 | case_221 | pass | deterministic |  |
 | case_222 | pass | deterministic |  |
 | case_224 | pass | deterministic |  |
 | case_225 | pass | deterministic |  |
 | case_226 | pass | deterministic |  |
 | case_227 | pass | deterministic |  |
-| case_228 | warn | deterministic | signed text may affect eligibility and no model review ran: limit_text_has_creative_requirement |
+| case_228 | pass | model_reviewed |  |
 | case_229 | pass | deterministic |  |
 | case_231 | pass | deterministic |  |
 | case_232 | pass | deterministic |  |
 | case_233 | pass | deterministic |  |
 | case_234 | pass | deterministic |  |
 | case_235 | pass | deterministic |  |
-| case_236 | warn | deterministic | signed text may affect eligibility and no model review ran: limit_text_has_creative_requirement |
-| case_237 | warn | deterministic | signed text may affect eligibility and no model review ran: limit_text_has_creative_requirement |
+| case_236 | pass | model_reviewed |  |
+| case_237 | pass | model_reviewed |  |
 | case_238 | pass | deterministic |  |
 | case_240 | pass | deterministic |  |
-| case_241 | warn | deterministic | signed text may affect eligibility and no model review ran: limit_text_has_creative_requirement |
-| case_242 | warn | deterministic | signed text may affect eligibility and no model review ran: request_has_creative_requirement |
+| case_241 | pass | model_reviewed | model exclusion accepted: ad_210 (creative_clearance, quoted ad-limit_880) |
+| case_242 | pass | model_reviewed |  |
 | case_243 | pass | deterministic |  |
 | case_244 | pass | deterministic |  |
 | case_245 | pass | deterministic |  |
-| case_246 | warn | deterministic | signed text may affect eligibility and no model review ran: limit_text_has_creative_requirement |
+| case_246 | pass | model_reviewed |  |
 | case_247 | pass | deterministic |  |
-| case_249 | warn | deterministic | signed text may affect eligibility and no model review ran: limit_text_has_creative_requirement |
+| case_249 | pass | model_reviewed |  |
 | case_250 | pass | deterministic |  |
 | case_251 | pass | deterministic |  |
 | case_253 | pass | deterministic |  |
 | case_254 | pass | deterministic |  |
 | case_255 | pass | deterministic |  |
 | case_256 | pass | deterministic |  |
-| case_257 | warn | deterministic | signed text may affect eligibility and no model review ran: request_has_creative_requirement |
+| case_257 | pass | model_reviewed |  |
 | case_258 | pass | deterministic |  |
 | case_260 | pass | deterministic |  |
 | case_261 | pass | deterministic |  |
@@ -253,14 +253,14 @@ Prose fields are compared structurally (which ads, which comparison IDs, budget 
 | case_264 | pass | deterministic |  |
 | case_265 | pass | deterministic |  |
 | case_266 | pass | deterministic |  |
-| case_267 | warn | deterministic | signed text may affect eligibility and no model review ran: request_has_creative_requirement |
-| case_268 | warn | deterministic | signed text may affect eligibility and no model review ran: limit_text_has_creative_requirement |
+| case_267 | pass | model_reviewed |  |
+| case_268 | pass | model_reviewed |  |
 | case_270 | pass | deterministic |  |
 | case_272 | pass | deterministic |  |
 | case_273 | pass | deterministic |  |
 | case_274 | pass | deterministic |  |
 | case_275 | pass | deterministic |  |
-| case_276 | warn | deterministic | signed text may affect eligibility and no model review ran: request_has_creative_requirement |
+| case_276 | pass | model_reviewed |  |
 | case_277 | pass | deterministic |  |
 | case_281 | pass | deterministic |  |
 | case_282 | pass | deterministic |  |
@@ -280,9 +280,9 @@ Prose fields are compared structurally (which ads, which comparison IDs, budget 
 | case_299 | pass | deterministic |  |
 | case_300 | pass | deterministic |  |
 | case_302 | pass | deterministic |  |
-| case_303 | warn | deterministic | signed text may affect eligibility and no model review ran: limit_text_has_creative_requirement |
-| case_304 | warn | deterministic | signed text may affect eligibility and no model review ran: request_has_creative_requirement |
-| case_305 | warn | deterministic | signed text may affect eligibility and no model review ran: limit_text_has_creative_requirement |
+| case_303 | pass | model_reviewed |  |
+| case_304 | pass | model_reviewed |  |
+| case_305 | pass | model_reviewed |  |
 | case_306 | pass | deterministic |  |
 | case_307 | pass | deterministic |  |
 | case_308 | pass | deterministic |  |
@@ -300,7 +300,7 @@ Prose fields are compared structurally (which ads, which comparison IDs, budget 
 | case_322 | pass | deterministic |  |
 | case_323 | pass | deterministic |  |
 | case_325 | pass | deterministic |  |
-| case_326 | warn | deterministic | signed text may affect eligibility and no model review ran: request_has_creative_requirement |
+| case_326 | pass | model_reviewed |  |
 | case_327 | pass | deterministic |  |
 | case_328 | pass | deterministic |  |
 | case_329 | pass | deterministic |  |
@@ -325,7 +325,7 @@ Prose fields are compared structurally (which ads, which comparison IDs, budget 
 | case_352 | pass | deterministic |  |
 | case_353 | pass | deterministic |  |
 | case_354 | pass | deterministic |  |
-| case_355 | warn | deterministic | signed text may affect eligibility and no model review ran: multi_delivery_arm |
+| case_355 | pass | model_reviewed |  |
 | case_358 | pass | deterministic |  |
 | case_359 | pass | deterministic |  |
 | case_360 | pass | deterministic |  |
@@ -340,10 +340,10 @@ Prose fields are compared structurally (which ads, which comparison IDs, budget 
 | case_372 | pass | deterministic |  |
 | case_374 | pass | deterministic |  |
 | case_375 | pass | deterministic |  |
-| case_376 | warn | deterministic | signed text may affect eligibility and no model review ran: limit_text_has_creative_requirement |
+| case_376 | pass | model_reviewed |  |
 | case_377 | pass | deterministic |  |
 | case_378 | pass | deterministic |  |
-| case_379 | warn | deterministic | signed text may affect eligibility and no model review ran: limit_text_has_creative_requirement |
+| case_379 | pass | model_reviewed |  |
 | case_380 | pass | deterministic |  |
 | case_382 | pass | deterministic |  |
 | case_383 | pass | deterministic |  |
@@ -351,16 +351,16 @@ Prose fields are compared structurally (which ads, which comparison IDs, budget 
 | case_385 | pass | deterministic |  |
 | case_386 | pass | deterministic |  |
 | case_387 | pass | deterministic |  |
-| case_388 | warn | deterministic | signed text may affect eligibility and no model review ran: limit_text_has_creative_requirement |
+| case_388 | pass | model_reviewed |  |
 | case_389 | pass | deterministic |  |
 | case_390 | pass | deterministic |  |
-| case_391 | warn | deterministic | signed text may affect eligibility and no model review ran: limit_text_has_creative_requirement |
+| case_391 | pass | model_reviewed |  |
 | case_392 | pass | deterministic |  |
 | case_393 | pass | deterministic |  |
-| case_394 | warn | deterministic | signed text may affect eligibility and no model review ran: limit_text_has_creative_requirement |
+| case_394 | pass | model_reviewed |  |
 | case_395 | pass | deterministic |  |
 | case_396 | pass | deterministic |  |
-| case_397 | warn | deterministic | signed text may affect eligibility and no model review ran: limit_text_has_creative_requirement |
+| case_397 | pass | model_reviewed | model exclusion accepted: ad_208 (request_rule, quoted ad-limit_873) |
 | case_398 | pass | deterministic |  |
 | case_399 | pass | deterministic |  |
 | case_400 | pass | deterministic |  |
@@ -368,11 +368,11 @@ Prose fields are compared structurally (which ads, which comparison IDs, budget 
 | case_402 | pass | deterministic |  |
 | case_404 | pass | deterministic |  |
 | case_406 | pass | deterministic |  |
-| case_407 | warn | deterministic | signed text may affect eligibility and no model review ran: request_has_creative_requirement |
+| case_407 | pass | model_reviewed |  |
 | case_408 | pass | deterministic |  |
-| case_409 | warn | deterministic | signed text may affect eligibility and no model review ran: limit_text_has_creative_requirement |
+| case_409 | pass | model_reviewed |  |
 | case_411 | pass | deterministic |  |
-| case_412 | warn | deterministic | signed text may affect eligibility and no model review ran: multi_delivery_arm |
+| case_412 | pass | model_reviewed |  |
 | case_413 | pass | deterministic |  |
 | case_414 | pass | deterministic |  |
 | case_415 | pass | deterministic |  |
@@ -391,9 +391,9 @@ Prose fields are compared structurally (which ads, which comparison IDs, budget 
 | case_430 | pass | deterministic |  |
 | case_431 | pass | deterministic |  |
 | case_432 | pass | deterministic |  |
-| case_433 | warn | deterministic | signed text may affect eligibility and no model review ran: limit_text_has_creative_requirement |
+| case_433 | pass | model_reviewed |  |
 | case_434 | pass | deterministic |  |
-| case_435 | warn | deterministic | signed text may affect eligibility and no model review ran: limit_text_has_creative_requirement |
+| case_435 | pass | model_reviewed |  |
 | case_436 | pass | deterministic |  |
 | case_437 | pass | deterministic |  |
 | case_438 | pass | deterministic |  |
@@ -405,17 +405,17 @@ Prose fields are compared structurally (which ads, which comparison IDs, budget 
 | case_446 | pass | deterministic |  |
 | case_447 | pass | deterministic |  |
 | case_448 | pass | deterministic |  |
-| case_449 | warn | deterministic | signed text may affect eligibility and no model review ran: multi_delivery_arm |
+| case_449 | pass | model_reviewed |  |
 | case_450 | pass | deterministic |  |
-| case_451 | warn | deterministic | signed text may affect eligibility and no model review ran: request_has_creative_requirement |
-| case_452 | warn | deterministic | signed text may affect eligibility and no model review ran: request_has_creative_requirement |
+| case_451 | pass | model_reviewed |  |
+| case_452 | pass | model_reviewed |  |
 | case_453 | pass | deterministic |  |
-| case_454 | warn | deterministic | signed text may affect eligibility and no model review ran: limit_text_has_creative_requirement |
-| case_455 | warn | deterministic | signed text may affect eligibility and no model review ran: limit_text_has_creative_requirement |
-| case_456 | warn | deterministic | signed text may affect eligibility and no model review ran: limit_text_has_creative_requirement |
-| case_457 | warn | deterministic | signed text may affect eligibility and no model review ran: limit_text_has_creative_requirement, multi_delivery_arm |
+| case_454 | pass | model_reviewed |  |
+| case_455 | pass | model_reviewed | model exclusion accepted: ad_216 (request_rule, quoted ad-limit_921) |
+| case_456 | pass | model_reviewed |  |
+| case_457 | pass | model_reviewed |  |
 | case_458 | pass | deterministic |  |
-| case_459 | warn | deterministic | signed text may affect eligibility and no model review ran: limit_text_has_creative_requirement |
+| case_459 | pass | model_reviewed |  |
 | case_460 | pass | deterministic |  |
 | case_461 | pass | deterministic |  |
 | case_462 | pass | deterministic |  |
@@ -458,10 +458,10 @@ Prose fields are compared structurally (which ads, which comparison IDs, budget 
 | case_507 | pass | deterministic |  |
 | case_510 | pass | deterministic |  |
 | case_512 | pass | deterministic |  |
-| case_513 | warn | deterministic | signed text may affect eligibility and no model review ran: limit_text_has_creative_requirement |
+| case_513 | pass | model_reviewed | model exclusion accepted: ad_102 (creative_clearance, quoted ad-limit_659) |
 | case_514 | pass | deterministic |  |
 | case_515 | pass | deterministic |  |
-| case_516 | warn | deterministic | signed text may affect eligibility and no model review ran: request_has_creative_requirement |
+| case_516 | pass | model_reviewed |  |
 | case_517 | pass | deterministic |  |
 | case_518 | pass | deterministic |  |
 | case_519 | pass | deterministic |  |
@@ -478,11 +478,11 @@ Prose fields are compared structurally (which ads, which comparison IDs, budget 
 | case_533 | pass | deterministic |  |
 | case_534 | pass | deterministic |  |
 | case_535 | pass | deterministic |  |
-| case_536 | warn | deterministic | signed text may affect eligibility and no model review ran: limit_text_has_creative_requirement |
+| case_536 | pass | model_reviewed |  |
 | case_537 | pass | deterministic |  |
 | case_538 | pass | deterministic |  |
 | case_539 | pass | deterministic |  |
-| case_541 | warn | deterministic | signed text may affect eligibility and no model review ran: multi_delivery_arm |
+| case_541 | pass | model_reviewed |  |
 | case_542 | pass | deterministic |  |
 | case_543 | pass | deterministic |  |
 | case_544 | pass | deterministic |  |
@@ -501,38 +501,38 @@ Prose fields are compared structurally (which ads, which comparison IDs, budget 
 | case_559 | pass | deterministic |  |
 | case_561 | pass | deterministic |  |
 | case_562 | pass | deterministic |  |
-| case_565 | warn | deterministic | signed text may affect eligibility and no model review ran: multi_delivery_arm |
+| case_565 | pass | model_reviewed |  |
 | case_567 | pass | deterministic |  |
 | case_568 | pass | deterministic |  |
 | case_569 | pass | deterministic |  |
-| case_570 | warn | deterministic | signed text may affect eligibility and no model review ran: limit_text_has_creative_requirement |
+| case_570 | pass | model_reviewed | model exclusion accepted: ad_13 (creative_clearance, quoted ad-limit_635) |
 | case_571 | pass | deterministic |  |
-| case_572 | warn | deterministic | signed text may affect eligibility and no model review ran: request_has_creative_requirement |
+| case_572 | pass | model_reviewed |  |
 | case_573 | pass | deterministic |  |
 | case_574 | pass | deterministic |  |
 | case_575 | pass | deterministic |  |
 | case_576 | pass | deterministic |  |
 | case_577 | pass | deterministic |  |
 | case_578 | pass | deterministic |  |
-| case_579 | warn | deterministic | signed text may affect eligibility and no model review ran: limit_text_has_creative_requirement |
+| case_579 | pass | model_reviewed | model exclusion accepted: ad_211 (creative_clearance, quoted ad-limit_885) |
 | case_580 | pass | deterministic |  |
-| case_581 | warn | deterministic | signed text may affect eligibility and no model review ran: request_has_creative_requirement |
+| case_581 | pass | model_reviewed |  |
 | case_582 | pass | deterministic |  |
 | case_584 | pass | deterministic |  |
 | case_585 | pass | deterministic |  |
 | case_586 | pass | deterministic |  |
 | case_587 | pass | deterministic |  |
-| case_588 | warn | deterministic | signed text may affect eligibility and no model review ran: limit_text_has_creative_requirement |
+| case_588 | pass | model_reviewed | model exclusion accepted: ad_219 (request_rule, quoted ad-limit_933) |
 | case_589 | pass | deterministic |  |
 | case_590 | pass | deterministic |  |
 | case_591 | pass | deterministic |  |
 | case_592 | pass | deterministic |  |
 | case_593 | pass | deterministic |  |
-| case_595 | warn | deterministic | signed text may affect eligibility and no model review ran: request_has_creative_requirement |
-| case_596 | warn | deterministic | signed text may affect eligibility and no model review ran: multi_delivery_arm |
+| case_595 | pass | model_reviewed |  |
+| case_596 | pass | model_reviewed |  |
 | case_597 | pass | deterministic |  |
 | case_598 | pass | deterministic |  |
-| case_599 | warn | deterministic | signed text may affect eligibility and no model review ran: request_has_creative_requirement |
+| case_599 | pass | model_reviewed |  |
 | case_600 | pass | deterministic |  |
 | case_601 | pass | deterministic |  |
 | case_602 | pass | deterministic |  |
@@ -543,11 +543,11 @@ Prose fields are compared structurally (which ads, which comparison IDs, budget 
 | case_607 | pass | deterministic |  |
 | case_608 | pass | deterministic |  |
 | case_609 | pass | deterministic |  |
-| case_610 | warn | deterministic | signed text may affect eligibility and no model review ran: request_has_creative_requirement |
+| case_610 | pass | model_reviewed |  |
 | case_611 | pass | deterministic |  |
-| case_612 | warn | deterministic | signed text may affect eligibility and no model review ran: limit_text_has_creative_requirement |
+| case_612 | pass | model_reviewed |  |
 | case_613 | pass | deterministic |  |
-| case_614 | warn | deterministic | signed text may affect eligibility and no model review ran: limit_text_has_creative_requirement |
+| case_614 | pass | model_reviewed |  |
 | case_617 | pass | deterministic |  |
 | case_618 | pass | deterministic |  |
 | case_619 | pass | deterministic |  |
@@ -555,17 +555,17 @@ Prose fields are compared structurally (which ads, which comparison IDs, budget 
 | case_621 | pass | deterministic |  |
 | case_622 | pass | deterministic |  |
 | case_624 | pass | deterministic |  |
-| case_625 | warn | deterministic | signed text may affect eligibility and no model review ran: limit_text_has_creative_requirement |
+| case_625 | pass | model_reviewed | model exclusion accepted: ad_75 (request_rule, quoted ad-limit_695) |
 | case_626 | pass | deterministic |  |
-| case_627 | warn | deterministic | signed text may affect eligibility and no model review ran: limit_text_has_creative_requirement |
+| case_627 | pass | model_reviewed |  |
 | case_628 | pass | deterministic |  |
 | case_629 | pass | deterministic |  |
 | case_631 | pass | deterministic |  |
 | case_632 | pass | deterministic |  |
 | case_634 | pass | deterministic |  |
 | case_635 | pass | deterministic |  |
-| case_638 | warn | deterministic | signed text may affect eligibility and no model review ran: multi_delivery_arm |
-| case_639 | warn | deterministic | signed text may affect eligibility and no model review ran: multi_delivery_arm |
+| case_638 | pass | model_reviewed |  |
+| case_639 | pass | model_reviewed |  |
 | case_640 | pass | deterministic |  |
 | case_641 | pass | deterministic |  |
 | case_642 | pass | deterministic |  |
